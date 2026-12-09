@@ -14,6 +14,8 @@ from openai import OpenAI
 from utils import append_jsonl, ensure_parent_dir, write_json, write_jsonl
 
 client = OpenAI(api_key=os.environ.get("OPENAI_API_KEY"))
+# fixed, so the section order (and therefore every slice) is the same on every run
+SECTION_ORDER_SEED = 0
 
 
 def encode_prompt(prompt_instructions: List[dict]):
@@ -40,7 +42,11 @@ def find_word_in_string(w: str, s: str):
 def post_process_gpt_response(response: str):
     if response is None:
         return []
-    raw_instructions = re.split(r"###|\n\n", response)
+    # split on ### or on a blank line that starts a new task, but not on a blank line
+    # between a task's Instruction and Output (some models put one there)
+    raw_instructions = re.split(
+        r"###|\n\s*\n(?=\s*(?:\*?\d+\.\*?\s*)?Instruction:)", response
+    )
     instructions = []
     for inst in raw_instructions:
         splitted_data = re.split(r"(Instruction|Output):", inst)
@@ -71,26 +77,6 @@ def load_seed_instruction_data(seed_tasks_path: Path) -> List[dict]:
     return instruction_data
 
 
-def pick_wiki_article(
-    wiki_articles_path: Path,
-    wiki_article_titles: List[str],
-    min_length: int,
-    rng: random.Random,
-) -> Tuple[str, str]:
-    max_attempts = len(wiki_article_titles) * 2 or 10
-    for _ in range(max_attempts):
-        wiki_topic_path = rng.choice(wiki_article_titles)
-        article_path = wiki_articles_path / wiki_topic_path
-        if not article_path.is_file():
-            continue
-        wiki_context = article_path.read_text(encoding="utf-8").strip()
-        if len(wiki_context) >= min_length:
-            return wiki_topic_path, wiki_context
-    raise ValueError(
-        f"Could not find a wiki article with at least {min_length} characters."
-    )
-
-
 def build_batch_tasks(
     seed_instruction_data: List[dict],
     wiki_articles_path: Path,
@@ -100,16 +86,41 @@ def build_batch_tasks(
     model_name: str,
     min_wiki_length: int,
     rng: random.Random,
+    slice_start: int = 0,
 ) -> Tuple[List[dict], Dict[str, dict]]:
     tasks = []
     metadata: Dict[str, dict] = {}
     batch_prefix = datetime.now(timezone.utc).strftime("%Y%m%d%H%M%S")
 
-    for idx in range(num_batch_prompts):
-        prompt_instructions = rng.sample(seed_instruction_data, num_sample_instructions)
-        wiki_topic_path, wiki_context = pick_wiki_article(
-            wiki_articles_path, wiki_article_titles, min_wiki_length, rng
+    contexts = {}
+    for title in sorted(wiki_article_titles):
+        text = (wiki_articles_path / title).read_text(encoding="utf-8").strip()
+        if len(text) >= min_wiki_length:
+            contexts[title] = text
+    if not contexts:
+        raise ValueError(
+            f"No wiki section in {wiki_articles_path} has at least {min_wiki_length} characters."
         )
+    # Shuffle the sections in a fixed order (same every run), then take the slice
+    # [slice_start, slice_start + num_batch_prompts). Consecutive slices never overlap,
+    # so a run too big for one batch can be split into several without repeating sections.
+    order = sorted(contexts)
+    random.Random(SECTION_ORDER_SEED).shuffle(order)
+    chosen = order[slice_start : slice_start + num_batch_prompts]
+    if not chosen:
+        raise ValueError(
+            f"slice_start={slice_start} is past the last section ({len(order)} sections)."
+        )
+    slice_end = slice_start + len(chosen)
+    print(f"Using sections {slice_start}-{slice_end - 1} of {len(order)}.")
+    if slice_end < len(order):
+        print(f"Next batch: set slice_start = {slice_end}.")
+    else:
+        print("This slice reaches the last section.")
+
+    for idx, wiki_topic_path in enumerate(chosen):
+        wiki_context = contexts[wiki_topic_path]
+        prompt_instructions = rng.sample(seed_instruction_data, num_sample_instructions)
         custom_id = f"instruct-{batch_prefix}-{idx:04d}-{uuid.uuid4().hex[:6]}"
         task_body = {
             "model": model_name,
@@ -129,6 +140,8 @@ def build_batch_tasks(
         )
         metadata[custom_id] = {
             "wiki_topic_path": wiki_topic_path,
+            # first line of a section file is its heading path; becomes the dataset's source_topic
+            "source_heading": wiki_context.splitlines()[0],
             "wiki_char_length": len(wiki_context),
             "num_seed_examples": num_sample_instructions,
         }
@@ -175,20 +188,23 @@ def parse_batch_results(result_file: Path, task_metadata: Dict[str, dict]):
         for line in fp:
             payload = json.loads(line)
             custom_id = payload.get("custom_id")
-            response = payload.get("response", {})
+            # error-file lines can have "response": null and the reason in "error"
+            response = payload.get("response") or {}
             status_code = response.get("status_code")
             if status_code != 200:
                 failed.append(
                     {
                         "custom_id": custom_id,
                         "status_code": status_code,
-                        "error": response.get("body"),
+                        "error": response.get("body") or payload.get("error"),
                     }
                 )
                 continue
             message_content = response["body"]["choices"][0]["message"]["content"]
             instructions = post_process_gpt_response(message_content)
-            source_topic = task_metadata.get(custom_id, {}).get("wiki_topic_path")
+            task = task_metadata.get(custom_id, {})
+            # heading path like "Huns > Society and culture"; older batches only stored the file name
+            source_topic = task.get("source_heading", task.get("wiki_topic_path"))
             for inst in instructions:
                 inst["source_topic"] = source_topic
                 successful.append(inst)
@@ -204,9 +220,26 @@ def handle_completed_batch(
     if batch_job.status != "completed":
         print(f"Batch {batch_job.id} not completed (status={batch_job.status}).")
         return [], []
+    if metadata.get("result_file"):
+        print(
+            f"Batch {batch_job.id} was already collected into "
+            f"{metadata.get('last_dataset_output')}; skipping to avoid duplicates. "
+            f"Remove 'result_file' from {batch_dir / 'metadata.json'} to collect again."
+        )
+        return [], []
     result_file = batch_dir / "results.jsonl"
-    download_batch_results(batch_job.output_file_id, result_file)
-    instructions, failed = parse_batch_results(result_file, metadata["task_metadata"])
+    instructions, failed = [], []
+    # successful requests are in the output file, failed ones in a separate error file
+    for file_id, path in (
+        (batch_job.output_file_id, result_file),
+        (batch_job.error_file_id, batch_dir / "errors.jsonl"),
+    ):
+        if not file_id:
+            continue
+        download_batch_results(file_id, path)
+        ok, bad = parse_batch_results(path, metadata["task_metadata"])
+        instructions += ok
+        failed += bad
     if instructions:
         append_jsonl(instructions, dataset_output_path)
         print(f"Appended {len(instructions)} instructions to {dataset_output_path}")
@@ -238,7 +271,8 @@ def submit_workflow(config: dict):
     num_sample_instructions = config["num_sample_instructions"]
     if len(seed_data) < num_sample_instructions:
         raise ValueError("num_sample_instructions exceeds available seed instructions.")
-    wiki_article_titles = os.listdir(wiki_articles_path)
+    # only *.md: skips files like macOS's .DS_Store, which isn't text and would crash the read
+    wiki_article_titles = [p.name for p in wiki_articles_path.glob("*.md")]
     tasks, task_metadata = build_batch_tasks(
         seed_instruction_data=seed_data,
         wiki_articles_path=wiki_articles_path,
@@ -248,6 +282,7 @@ def submit_workflow(config: dict):
         model_name=config["model_name"],
         min_wiki_length=config["min_wiki_length"],
         rng=rng,
+        slice_start=config.get("slice_start", 0),
     )
 
     timestamp = datetime.now(timezone.utc).strftime("%Y%m%d-%H%M%S")
@@ -269,6 +304,7 @@ def submit_workflow(config: dict):
         "wiki_articles_path": str(wiki_articles_path.resolve()),
         "num_sample_instructions": num_sample_instructions,
         "num_batch_prompts": config["num_batch_prompts"],
+        "slice_start": config.get("slice_start", 0),
         "completion_window": config["completion_window"],
         "created_at": datetime.now(timezone.utc).isoformat(),
         "random_seed": random_seed,
@@ -323,10 +359,13 @@ def main():
 
     submit_config = {
         "seed_tasks_path": "seed_instructions.jsonl",
-        "wiki_articles_path": "results2",
+        "wiki_articles_path": "data/sections",
         "num_sample_instructions": 5,
-        "num_batch_prompts": 500,
-        "model_name": "gpt-5-nano",
+        # data/sections has 948 sections; one batch for all of them exceeded the queue limit,
+        # so submit 4 batches of 240: slice_start = 0, 240, 480, 720 (wait for each to finish)
+        "num_batch_prompts": 240,
+        "slice_start": 0,
+        "model_name": "gpt-6.2-sol",  # chosen from the pilot (src/pilot.py)
         "min_wiki_length": 50,
         "completion_window": "24h",
         "batch_root": "data/batches",

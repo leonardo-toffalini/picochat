@@ -4,15 +4,24 @@
 This project demonstrates how to finetune a base model on bespoke data alpaca style.
 
 Steps:
-1. Scrape wikipedia articles under a category which we want the model to learn. (e.g. History of Hungary)
+1. Scrape the wikipedia articles of the topic we want the model to learn (e.g. History of Hungary), split into sections.
 2. Dispatch batch api calls to openai following the method presented in the alpaca paper. [1]
 3. Finetune a Llama base model on the custom alpaca style dataset with unsloth.ai. [2]
 4. Try out the model with ollama
 
 ### Scraping wikipedia
-Reading in the contents of all the wikipedia articles under a category, and
-even recursively reading subcategories is done with the `wikipedia-api` python
-package in the `src/scrape_wiki_category.py` script.
+`uv run src/scrape_wiki_category.py` uses the `wikipedia-api` python package to
+read every article linked from the topic's navigation box
+(`Template:History of Hungary`, a list of key articles curated by Wikipedia
+editors). Categories are not used: their subcategories quickly drift off-topic.
+
+Each article is split into sections and saved as one file per section under
+`data/sections/`. The first line of a file is the heading path (e.g.
+`Kingdom of Hungary > Aftermath`) for context. Reference sections (See also,
+References, ...) are dropped and very short sections are merged into the
+previous one. A section is a better unit for instruction generation than a
+whole article: long articles yield proportionally more instructions, and each
+prompt stays short and focused.
 
 ### Batched instruct data generation
 1. export `OPENAI_API_KEY`.

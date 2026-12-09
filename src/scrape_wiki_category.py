@@ -1,4 +1,5 @@
 import os
+
 import wikipediaapi
 
 wiki_wiki = wikipediaapi.Wikipedia(
@@ -7,32 +8,81 @@ wiki_wiki = wikipediaapi.Wikipedia(
     extract_format=wikipediaapi.ExtractFormat.WIKI,
 )
 
+# the navigation box at the bottom of "History of Hungary": a human-curated list of the topic's key articles
+NAVBOX = "Template:History of Hungary"
+OUTPUT_PATH = "data/sections"
+# reference/navigation sections with no history content
+SKIP_SECTIONS = {
+    "See also",
+    "Notes",
+    "References",
+    "Sources",
+    "Further reading",
+    "External links",
+    "Bibliography",
+    "Citations",
+    "Footnotes",
+}
+# sections shorter than this are merged into the previous section
+MIN_SECTION_CHARS = 300
+# broad articles where only one top-level section is on topic: article title -> section to keep
+# (the "Hungary" country article also covers geography, economy, cuisine, sport, ...)
+KEEP_ONLY_SECTION = {"Hungary": "History"}
 
-def get_pages_for_category(cat, output_path="results", level=0, max_level=1):
-    for c in cat.categorymembers.values():
-        if c.ns == wikipediaapi.Namespace.CATEGORY and level < max_level:
-            get_pages_for_category(
-                c, output_path=output_path, level=level + 1, max_level=max_level
-            )
+
+def iter_sections(sections, path):
+    for s in sections:
+        if s.title in SKIP_SECTIONS:
+            continue
+        yield path + [s.title], s.text.strip()
+        yield from iter_sections(s.sections, path + [s.title])
+
+
+def split_into_sections(page):
+    """Return [(heading path, text)], with the intro first and short sections merged backwards."""
+    keep = KEEP_ONLY_SECTION.get(page.title)
+    if keep:
+        chunks = []  # the intro of a broad article is off topic too
+        sections = [s for s in page.sections if s.title == keep]
+    else:
+        chunks = [([page.title], page.summary.strip())]
+        sections = page.sections
+    chunks += iter_sections(sections, [page.title])
+    merged = []
+    for path, text in chunks:
+        if not text:  # heading-only section; its subsections carry the content
+            continue
+        if merged and len(text) < MIN_SECTION_CHARS:
+            merged[-1][1] += f"\n\n{path[-1]}\n{text}"
         else:
-            if c.title.startswith("Category:"):
-                continue
-            title = c.title.replace("/", "-")  # sanitize the title a little
-            print("Processing: ", title, " " * 50, end="\r")
-            try:
-                with open(os.path.join(output_path, f"{title}.md"), "w") as f:
-                    f.write(c.title + "\n")
-                    f.write(c.text)
-            except FileNotFoundError:
-                print("You probably forgot to create the output path: ", output_path)
-                return
-            except:  # noqa: E722
-                pass
+            merged.append([path, text])
+    return merged
+
+
+def save_article_sections(page, output_path):
+    title = page.title.replace("/", "-")  # sanitize the title a little
+    for i, (path, text) in enumerate(split_into_sections(page)):
+        # the heading path gives the model context, since instructions must stand alone
+        with open(os.path.join(output_path, f"{title}__{i:02d}.md"), "w") as f:
+            f.write(" > ".join(path) + "\n")
+            f.write(text)
 
 
 def main():
-    cat = wiki_wiki.page("Category:History of Hungary")
-    get_pages_for_category(cat, output_path="results3", max_level=2)
+    os.makedirs(OUTPUT_PATH, exist_ok=True)
+    articles = [
+        p
+        for p in wiki_wiki.page(NAVBOX).links.values()
+        if p.ns == wikipediaapi.Namespace.MAIN
+    ]
+    for page in articles:
+        print("Processing: ", page.title, " " * 50, end="\r")
+        try:
+            save_article_sections(page, OUTPUT_PATH)
+        # OSError covers file errors and requests' network errors (RequestException subclasses it)
+        except OSError as e:
+            print(f"\nFailed to save {page.title!r}: {e}")
+    print(f"\nSaved {len(os.listdir(OUTPUT_PATH))} sections to {OUTPUT_PATH}/")
 
 
 if __name__ == "__main__":
