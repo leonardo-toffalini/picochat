@@ -1,0 +1,68 @@
+==============================================================================
+TEACHING SAMPLE 06: What post-processing threw away
+==============================================================================
+
+Step 2b of the pipeline: post_process_gpt_response() in src/generate_instruct_dataset.py
+Source: all 948 raw responses in data/batches/*/results.jsonl, re-parsed with the real function
+
+The parser splits each raw response on ### and keeps a task only if:
+  - it splits cleanly into "Instruction:" and "Output:"
+  - the instruction is longer than 3 words and at most 150 words
+  - the instruction starts with a letter or digit (not punctuation, not a non-ASCII character)
+
+REAL RESULT
+  tasks kept:     18,817   -> data/generated_instructions.jsonl
+  tasks dropped:     143   (0.75%)
+     100  started with punctuation
+      41  could not be split into Instruction / Output
+       2  started with a non-ASCII character
+       0  3 words or fewer
+       0  over 150 words
+
+The surprise: every real drop was a GOOD task, lost to formatting.
+
+1) Started with punctuation: the model wrote the label in bold, **Instruction:**,
+   so the instruction text began with the leftover "**".
+  *1.* **Instruction:** Summarize in one sentence what is known about armor among the Huns, distinguishing archaeological finds from scholarly interpretations.  
+  **Output:** Defensive equipment is rarely found in Hunnic-period graves, but the Huns are thought to have used lamellar armor and may have worn helmets of the Spangenhelm type.
+
+  *2.* **Instruction:** What does Ammianus’s silence about Hunnic armor establish, and what does it leave unresolved?  
+  **Output:** It establishes that he does not mention the Huns using armor. It does not establish whether they actually wore it.
+
+2) Could not be split: in 40 tasks the model wrote "Answer:" instead of "Output:".
+   (The 41st was a classification task whose answer used "Output:" as a category
+   name, so the text split in the wrong place.)
+  *1.* Instruction: When was the First Hungarian Republic established, and which state did it replace?  
+  *1.* Answer: It was established on 16 November 1918 and replaced the Kingdom of Hungary.
+
+  *2.* Instruction: Arrange these events from earliest to latest: the restoration of the First Hungarian Republic, the proclamation of the Hungarian Soviet Republic, and the founding of the First Hungarian Republic.  
+  *2.* Answer: The founding of the First Hungarian Republic → the proclamation of the Hungarian Soviet Republic → the restoration of the First Hungarian Republic.
+
+3) Started with a non-ASCII character: a curly quotation mark (“), not a plain ".
+  *3.* Instruction: “Matthias Corvinus inherited the Hungarian throne directly from his father, King John Hunyadi.” What historical error does this sentence contain?
+  *3.* Output: John Hunyadi was never crowned king. He served as governor and then regent, so Matthias did not inherit the crown directly from him.
+
+  *13.* Instruction: “Rome took control of the region that is now Hungary in a single campaign.” Is this statement true or false? Justify your choice in one sentence.
+  *13.* Output: **False:** Roman expansion took place in several waves, and the Transdanubian tribes surrendered without fighting after earlier campaigns farther south.
+
+Lesson: always look at what your filters throw away, not only at what they keep.
+Here they caught no bad tasks at all, and silently lost 143 good ones.
+
+MADE-UP EXAMPLES (not from our data: written to show what the word-count rules are for)
+The real run never triggered these two rules, so here is what they would catch.
+
+a) 3 words or fewer -> dropped (too vague to teach anything):
+  ###
+  *1.* Instruction: Name a king.
+  *1.* Output: Stephen I.
+  ###
+
+b) Over 150 words -> dropped. This instruction (290 words) pastes the whole source
+   section from sample 01 into the task. A user would never ask this, and the
+   fine-tuned model could not rely on such a long text being there:
+  ###
+  *2.* Instruction: Summarize this text in one sentence: “After some 150 years of wars with the Hungarians and other states, the Ottomans gained a decisive victory over the Hungarian army at the Battle of Mohács in 1526, where King Louis II died while fleeing. Amid political chaos, the divided Hungarian nobility elected two kings simultaneously, John Zápolya and Ferdinand I of the Habsburg dynasty. With the conquest of Buda by the Turks in 1541, Hungary was divided into three parts and remained so until the end of the 17th century. The north-western part, termed as Royal Hungary, was annexed by the Habsburgs, who ruled as kings of Hungary. The eastern part of the kingdom became independent as the Principality of Transylvania, under Ottoman (and later Habsburg) suzerainty. The remaining central area, including the capital Buda, was known as the Pashalik of Buda. In 1686, the Holy League's army, containing over 74,000 men from various nations, reconquered Buda from the Turks. After more crushing defeats of the Ottomans in the next few years, the Kingdom of Hungary was removed from Ottoman rule by 1718. The last raid into Hungary by the Ottoman vassals Tatars from Crimea took place in 1717. The constrained Habsburg Counter-Reformation efforts in the 17th century reconverted the majority of the kingdom to Catholicism. The ethnic composition of Hungary was fundamentally changed as a consequence of the prolonged warfare with the Turks. A large part of the country became devastated, population growth was stunted, and many smaller settlements perished. The Austrian-Habsburg government settled large groups of Serbs and other Slavs in the depopulated south, and settled Germans (called Danube Swabians) in various areas, but Hungarians were not allowed to settle or re-settle in the south of the Carpathian Basin.”
+  *2.* Output: After the Ottoman victory at Mohács in 1526, Hungary was split into three parts until the Habsburg-led reconquest at the end of the 17th century.
+  ###
+
+(Both were run through the real post_process_gpt_response(): it returns nothing for either.)

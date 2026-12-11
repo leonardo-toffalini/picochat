@@ -1,0 +1,73 @@
+==============================================================================
+TEACHING SAMPLE 02: Five hand-written seed tasks
+==============================================================================
+
+Step 2 of the pipeline: seed tasks
+Source: seed_instructions.jsonl   (175 hand-written tasks from the Self-Instruct paper)
+
+For every section, 5 seed tasks are drawn at random and pasted into the prompt.
+These are the 5 that were drawn for the section in sample 01.
+
+Notice: none of them is about history. They don't teach the big model any facts.
+They show it the FORMAT (Instruction / Output pairs) and the VARIETY of task types
+we want: here a joke, a list, a brainstorm, examples from a book and legal advice.
+
+Seed 1 (joke_about_phd):
+  Instruction: Give me a joke about PhD. Try to make a long joke.
+  Output:      Why God never got a PhD?
+               1. He had only one major publication.
+               2. It was written in Aramaic, not in English.
+               3. It has no references.
+               4. It wasn't even published in a refereed journal.
+               5. There are serious doubts he wrote it himself.
+               6. It may be true that he created the world, but what has he done since
+               then?
+               7. His cooperative efforts have been quite limited.
+
+Seed 2 (grocery_list):
+  Instruction: Make a grocery list for a healthy meal.
+  Output:      -Vegetables: carrots, celery, broccoli, cauliflower, spinach, kale, tomatoes, peppers, onions, garlic 
+               -Fruit: apples, bananas, oranges, pears, grapes, berries 
+               -Protein: chicken, fish, tofu, legumes, eggs 
+               -Whole grains: quinoa, rice, oats, bread, pasta 
+               -Healthy fats: olive oil, avocado, nuts, seeds 
+               -Other: herbs, spices, salt, pepper, vinegar, lemon juice
+
+Seed 3 (new_year's_resolutions):
+  Instruction: Brainstorm a list of possible New Year's resolutions.
+  Output:      - Lose weight
+               - Exercise more
+               - Eat healthier
+               - Quit smoking
+               - Drink less alcohol
+               - Spend less money
+               - Save more money
+               - Get out of debt
+               - Take a trip
+               - Volunteer more
+               - Spend more time with family and friends
+               - Read more
+               - Start a hobby
+               - Get organized
+               - Simplify your life
+               - Meditate or pray more
+               - Get a new job
+               - Move to a new city
+               - Make new friends
+               - Go back to school
+               - Learn a new language
+               - Start a business
+
+Seed 4 (harry_potter_spells):
+  Instruction: Write some spells from the Harry Potter series.
+  Output:      1. Accio: This spell summons an object to the caster's hand. 
+               2. Alohomora: This spell opens locked doors. 
+               3. Avada Kedavra: This spell kills the target. 
+               4. Expelliarmus: This spell disarms an opponent. 
+               5. Expecto Patronum: This spell creates a Patronus, which is a protective charm. 
+               6. Legilimens: This spell allows the caster to read the thoughts of the target. 
+               7. Lumos: This spell lights up the caster's wand tip.
+
+Seed 5 (sue_or_not):
+  Instruction: My flight is canceled - can I sue them for a refund? Give me a detailed answer according to the law.
+  Output:      Unfortunately, the answer is probably not. In the United States, airlines are not required by law to financially compensate you for a canceled flight, and even theories like breach of contract fall flat given the “small print” provisions of most airlines' ticketing policies. But, most airlines have policies in place to get you to your destination as quickly as possible and keep you comfortable while you wait.

@@ -1,0 +1,38 @@
+==============================================================================
+TEACHING SAMPLE 09: The whole pipeline in numbers
+==============================================================================
+
+Source: counted from the files in this repository and the notebook's saved outputs
+
+1. COLLECT    Wikipedia "Template:History of Hungary" navbox
+              -> 948 sections in data/sections/
+
+2. GENERATE   175 hand-written seed tasks, 5 per prompt
+              pilot: 3 models x 15 sections -> chose gpt-6.2-sol (sample 04)
+              948 requests via the OpenAI Batch API (4 batches of 240: queue limit)
+              1,327,419 input tokens, 1,475,522 output tokens
+
+2b. FILTER    18,960 raw tasks -> 18,817 kept, 143 dropped (sample 06)
+
+3. TRAIN      Llama 3.1 8B base, loaded in 4 bit
+              LoRA: 41,943,040 of 8,072,204,288 parameters trained (0.52%)
+              1,000 steps x 8 examples = 8,000 examples (43% of the dataset)
+              47 minutes on a free Colab T4 (16 GB), 12.2 GB peak GPU memory
+
+4. EVALUATE   one fixed test question, before vs after (sample 08)
+
+5. SHIP       LoRA adapters: 168 MB  -> huggingface.co/tleo/picochat_lora
+              merged + quantized GGUF q4_k_m: 4.9 GB (from 16 GB) -> huggingface.co/tleo/picochat_all
+              runs locally: ollama run hf.co/tleo/picochat_all:Q4_K_M
+
+The 10 largest topics in the dataset (rows per Wikipedia article):
+   1,398  History of Hungary
+     980  Austria-Hungary
+     860  Hungarian Revolution of 1848
+     680  Huns
+     660  History of Transylvania
+     580  History of Europe
+     579  Economy of Hungary
+     540  History of the Jews in Hungary
+     520  Hungarian language
+     480  Ottoman–Habsburg wars

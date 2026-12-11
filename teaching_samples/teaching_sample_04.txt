@@ -1,0 +1,77 @@
+==============================================================================
+TEACHING SAMPLE 04: Pilot: which model should write our data?
+==============================================================================
+
+Step 2 of the pipeline, before scaling up: src/pilot.py
+Source: data/pilot/   (3 models, the SAME 15 sections and the SAME seed tasks each)
+
+Generating data for all 948 sections costs real money, so we first ran a small
+pilot: 15 sections x 3 candidate models, then compared the results.
+
+                 tasks kept   whole responses   different    point at     reasoning
+  model          (of 300)      thrown away     first words  "the text"*    tokens
+  gpt-6.2-sol       300 / 300       0            87           2           251
+  gpt-6.1-terra     300 / 300       0            63           4         1,729
+  gpt-6-luna        280 / 300       1            71          11         9,194
+
+  * instructions mentioning "this account / the passage / the text". Some quote the
+    text inline, which is fine; the rest only make sense if you have read the article,
+    which breaks the master prompt's rule 6 ("should not implicitly reference the article").
+
+What we read from this:
+  - gpt-6-luna lost one whole response (20 tasks): it wrote **Instruction:** in bold,
+    so our parser could not read any of it (see sample 06). It also pointed at "the text"
+    most often, and used 36x more reasoning tokens than sol (slower, more expensive).
+  - gpt-6.1-terra wrote shorter, less varied tasks (63 different first words vs 87).
+  - gpt-6.2-sol kept every task, had the most variety and the fewest reasoning tokens.
+    -> we chose gpt-6.2-sol for the full run.
+
+Side by side: the first 4 tasks each model wrote for the same section
+(Hungarian–Ottoman Wars__08.md):
+
+----- gpt-6.2-sol -----
+  Instruction: Summarize the aftermath of the Battle of Varna in two sentences, focusing on John Hunyadi’s return to campaigning and his defeat at the Second Battle of Kosovo.
+  Output:      Hungary recovered enough strength after Varna for John Hunyadi to lead another expedition down the Danube, but Ottoman counterattacks drove it back. In 1448, Hunyadi marched into Serbia, where Murad II defeated his army at the Second Battle of Kosovo.
+
+  Instruction: Who won the Second Battle of Kosovo in 1448, and who led the opposing army?
+  Output:      Ottoman Sultan Murad II won the battle. John Hunyadi led the opposing army.
+
+  Instruction: Arrange these events from earliest to latest: Mehmed II captures Constantinople; Hunyadi marches into Serbia in 1448; Ottoman counterattacks repel Hunyadi’s post-Varna Danube expedition.
+  Output:      1. Ottoman counterattacks repel Hunyadi’s post-Varna Danube expedition.
+               2. Hunyadi marches into Serbia in 1448.
+               3. Mehmed II captures Constantinople in 1453.
+
+  Instruction: Classify each figure by role: John Hunyadi, Murad II, and Mehmed II. Use the labels “Hungarian commander,” “Ottoman victor at the Second Battle of Kosovo,” and “Ottoman conqueror of Constantinople.”
+  Output:      - John Hunyadi — Hungarian commander
+               - Murad II — Ottoman victor at the Second Battle of Kosovo
+               - Mehmed II — Ottoman conqueror of Constantinople
+
+
+----- gpt-6.1-terra -----
+  Instruction: Who led the Hungarian army against the Ottomans at the Second Battle of Kosovo in 1448?
+  Output:      John Hunyadi.
+
+  Instruction: Summarize the outcome of the Second Battle of Kosovo in one sentence.
+  Output:      Sultan Murad II’s Ottoman forces defeated the Hungarian army led by John Hunyadi.
+
+  Instruction: Put these events in chronological order: the fall of Constantinople, the Battle of Varna, and the Second Battle of Kosovo.
+  Output:      Battle of Varna (1444), Second Battle of Kosovo (1448), fall of Constantinople (1453).
+
+  Instruction: Calculate the number of years between the Second Battle of Kosovo in 1448 and the Ottoman capture of Constantinople in 1453.
+  Output:      Five years.
+
+
+----- gpt-6-luna -----
+  Instruction: Summarize this account in two sentences: After the Battle of Varna, the Hungarians recovered and Hunyadi led another expedition down the Danube, but Turkish counterattacks drove it back. In 1448, he marched into Serbia with about 24,000 Hungarians and lost to Murad II at the Second Battle of Kosovo.
+  Output:      After Varna, Hunyadi led a renewed expedition down the Danube, but Turkish counterattacks forced it back. In 1448, he invaded Serbia with about 24,000 Hungarians and was defeated by Murad II at Kosovo.
+
+  Instruction: Which leader won the Second Battle of Kosovo, and in what year was it fought?
+  Output:      Murad II won the Second Battle of Kosovo in 1448.
+
+  Instruction: Put these events in chronological order: the Ottoman capture of Constantinople; Hunyadi’s defeat at the Second Battle of Kosovo; the Battle of Varna.
+  Output:      1. The Battle of Varna  
+               2. Hunyadi’s defeat at the Second Battle of Kosovo in 1448  
+               3. The Ottoman capture of Constantinople in 1453
+
+  Instruction: Classify each statement as supported or unsupported by this account: (a) Hunyadi’s army entered Serbia in 1448. (b) Hunyadi won the Second Battle of Kosovo. (c) Constantinople was captured in 1453.
+  Output:      (a) Supported. (b) Unsupported; Murad II won the battle. (c) Supported.

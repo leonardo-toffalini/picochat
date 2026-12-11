@@ -1,0 +1,32 @@
+==============================================================================
+TEACHING SAMPLE 08: Before vs after fine-tuning
+==============================================================================
+
+Steps 3-4 of the pipeline: the same question, before and after training
+Source: saved outputs of src/train.ipynb (full run: 1,000 steps, 47 minutes on a free T4)
+
+Instruction: How did the Battle of Mohács in 1526 change Hungary? Answer in two sentences.
+Input:       Hungary > History > Ottoman wars (1526-1699)
+
+What to look for:
+  - Length: the question asks for TWO sentences.
+  - Stopping: <|end_of_text|> means the model ended on its own; the base model
+    runs until it hits the 128-token limit, mid-sentence.
+  - Facts: fine-tuning teaches format and topic, not truth. The base model says
+    the Ottomans captured "Budapest" (the city only exists since 1873). The
+    fine-tuned answers are closer, but they blur the timeline: the Ottomans took
+    Buda, and Hungary split into three parts, only in 1541, 15 years after Mohács.
+  - The three AFTER answers differ: the model samples randomly, so each run
+    words it differently.
+
+----- BEFORE training (base model) -----
+The Battle of Mohács in 1526 was a significant event in Hungarian history that had a profound impact on the country's future. The battle took place on August 29, 1526, between the Hungarian army and the Ottoman forces led by Sultan Suleiman the Magnificent. The Hungarians, led by King Louis II, were defeated in the battle, which resulted in the capture of Budapest and the annexation of large parts of Hungary by the Ottoman Empire. The defeat of the Hungarians at Mohács marked the beginning of a period of Ottoman rule in Hungary that would last for more than 150 years. The
+
+----- AFTER training -----
+The Ottoman victory at Mohács ended the medieval Kingdom of Hungary. The Habsburgs later restored a Hungarian kingdom, but it was a dynastic realm in which the Habsburgs ruled as kings.<|end_of_text|>
+
+----- AFTER training (streamed) -----
+The defeat at Mohács left Hungary divided into warring principalities. The Ottomans occupied Buda, and the Habsburgs took over the western half of the kingdom.<|end_of_text|>
+
+----- AFTER training (reloaded adapters) -----
+The defeat at Mohács in 1526 left Hungary without a king and exposed it to further Ottoman incursions. Hungary was divided into three parts, and the Ottoman Empire gained control of the southern half.<|end_of_text|>

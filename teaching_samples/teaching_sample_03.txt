@@ -1,0 +1,93 @@
+==============================================================================
+TEACHING SAMPLE 03: The full prompt the big model sees
+==============================================================================
+
+Step 2 of the pipeline: one request to the generator model
+Source: data/batches/batch_20261208-211040/tasks.jsonl, request instruct-20261208211040-0004-015586
+Model: gpt-6.2-sol   (one of 948 requests, sent through the OpenAI Batch API)
+
+The request has two messages:
+  SYSTEM = master prompt (src/master_prompt.txt) + the 5 seed tasks from sample 02
+  USER   = the Wikipedia section from sample 01
+
+The model is asked to write 20 new tasks about the section, in the seed tasks' format.
+
+##################################  SYSTEM  ##################################
+You are asked to come up with a set of 20 diverse task instructions and answers based on the provided wikipedia article. These task instructions will be given to a GPT model and we will evaluate the GPT model for completing the instructions.
+
+Here are the requirements:
+1. Try not to repeat the verb for each instruction to maximize diversity.
+2. The language used for the instruction also should be diverse. For example, you should combine questions with imperative instrucitons.
+3. The type of instructions should be diverse. The list should include diverse types of tasks like open-ended generation, classification, editing, etc.
+4. A GPT language model should be able to complete the instruction. For example, do not ask the assistant to create any visual or audio output. For another example, do not ask the assistant to wake you up at 5pm or set a reminder because it cannot perform any action.
+5. The instructions should be in English.
+6. The instruction should be self contained. The instruction should not implicitly reference the provided wikipedia article.
+7. The instructions should be 1 to 2 sentences long. Either an imperative sentence or a question is permitted.
+8. The instruction must be understandable without the context of the wikipedia article.
+9. The output should be an appropriate response to the instruction. Make sure the output is less than 100 words.
+10. You must answer the instruction after posing the problem.
+11. Clearly separate the tasks with three hashtags (e.g. ###) as seen in the following examples.
+
+Here is a list of 5 example tasks:
+
+###
+*1.* Instruction: Give me a joke about PhD. Try to make a long joke.
+*1.* Output: Why God never got a PhD?
+1. He had only one major publication.
+2. It was written in Aramaic, not in English.
+3. It has no references.
+4. It wasn't even published in a refereed journal.
+5. There are serious doubts he wrote it himself.
+6. It may be true that he created the world, but what has he done since
+then?
+7. His cooperative efforts have been quite limited.
+###
+*2.* Instruction: Make a grocery list for a healthy meal.
+*2.* Output: -Vegetables: carrots, celery, broccoli, cauliflower, spinach, kale, tomatoes, peppers, onions, garlic 
+-Fruit: apples, bananas, oranges, pears, grapes, berries 
+-Protein: chicken, fish, tofu, legumes, eggs 
+-Whole grains: quinoa, rice, oats, bread, pasta 
+-Healthy fats: olive oil, avocado, nuts, seeds 
+-Other: herbs, spices, salt, pepper, vinegar, lemon juice
+###
+*3.* Instruction: Brainstorm a list of possible New Year's resolutions.
+*3.* Output: - Lose weight
+- Exercise more
+- Eat healthier
+- Quit smoking
+- Drink less alcohol
+- Spend less money
+- Save more money
+- Get out of debt
+- Take a trip
+- Volunteer more
+- Spend more time with family and friends
+- Read more
+- Start a hobby
+- Get organized
+- Simplify your life
+- Meditate or pray more
+- Get a new job
+- Move to a new city
+- Make new friends
+- Go back to school
+- Learn a new language
+- Start a business
+###
+*4.* Instruction: Write some spells from the Harry Potter series.
+*4.* Output: 1. Accio: This spell summons an object to the caster's hand. 
+2. Alohomora: This spell opens locked doors. 
+3. Avada Kedavra: This spell kills the target. 
+4. Expelliarmus: This spell disarms an opponent. 
+5. Expecto Patronum: This spell creates a Patronus, which is a protective charm. 
+6. Legilimens: This spell allows the caster to read the thoughts of the target. 
+7. Lumos: This spell lights up the caster's wand tip.
+###
+*5.* Instruction: My flight is canceled - can I sue them for a refund? Give me a detailed answer according to the law.
+*5.* Output: Unfortunately, the answer is probably not. In the United States, airlines are not required by law to financially compensate you for a canceled flight, and even theories like breach of contract fall flat given the “small print” provisions of most airlines' ticketing policies. But, most airlines have policies in place to get you to your destination as quickly as possible and keep you comfortable while you wait.
+###
+
+###################################  USER  ###################################
+Hungary > History > Ottoman wars (1526–1699)
+After some 150 years of wars with the Hungarians and other states, the Ottomans gained a decisive victory over the Hungarian army at the Battle of Mohács in 1526, where King Louis II died while fleeing. Amid political chaos, the divided Hungarian nobility elected two kings simultaneously, John Zápolya and Ferdinand I of the Habsburg dynasty. With the conquest of Buda by the Turks in 1541, Hungary was divided into three parts and remained so until the end of the 17th century. The north-western part, termed as Royal Hungary, was annexed by the Habsburgs, who ruled as kings of Hungary. The eastern part of the kingdom became independent as the Principality of Transylvania, under Ottoman (and later Habsburg) suzerainty. The remaining central area, including the capital Buda, was known as the Pashalik of Buda.
+In 1686, the Holy League's army, containing over 74,000 men from various nations, reconquered Buda from the Turks. After more crushing defeats of the Ottomans in the next few years, the Kingdom of Hungary was removed from Ottoman rule by 1718. The last raid into Hungary by the Ottoman vassals Tatars from Crimea took place in 1717. The constrained Habsburg Counter-Reformation efforts in the 17th century reconverted the majority of the kingdom to Catholicism. The ethnic composition of Hungary was fundamentally changed as a consequence of the prolonged warfare with the Turks. A large part of the country became devastated, population growth was stunted, and many smaller settlements perished. The Austrian-Habsburg government settled large groups of Serbs and other Slavs in the depopulated south, and settled Germans (called Danube Swabians) in various areas, but Hungarians were not allowed to settle or re-settle in the south of the Carpathian Basin.

@@ -1,0 +1,31 @@
+==============================================================================
+TEACHING SAMPLE 07: From dataset rows to what the model trains on
+==============================================================================
+
+Step 3 of the pipeline: the training data
+Source: data/generated_instructions.jsonl   (18,817 rows; 20 come from the section in sample 01)
+Published as: huggingface.co/datasets/tleo/hungary_history_alpaca
+
+Each row is one task from sample 05, after post-processing. In the notebook the
+`source_topic` column (the heading path) becomes the `input`.
+
+----- 3 rows, as stored -----
+{"instruction": "What happened at the Battle of Mohács in 1526, and what became of King Louis II?", "input": "", "output": "The Ottomans decisively defeated the Hungarian army, and King Louis II died while fleeing.", "source_topic": "Hungary > History > Ottoman wars (1526–1699)"}
+{"instruction": "Identify the two men elected king by rival groups of Hungarian nobles after Louis II’s death, and specify which man belonged to the Habsburg dynasty.", "input": "", "output": "John Zápolya and Ferdinand I were both elected king. Ferdinand I belonged to the Habsburg dynasty.", "source_topic": "Hungary > History > Ottoman wars (1526–1699)"}
+{"instruction": "Match each territory—Royal Hungary, the Principality of Transylvania, and the Pashalik of Buda—to its location in the divided Hungarian kingdom after 1541: northwest, east, or center.", "input": "", "output": "- Royal Hungary — northwest\n- Principality of Transylvania — east\n- Pashalik of Buda — center", "source_topic": "Hungary > History > Ottoman wars (1526–1699)"}
+
+----- the first row, as the model actually sees it during training -----
+The notebook fills each row into the Alpaca template and appends the end-of-text
+token. That token is how the fine-tuned model learns to STOP after its answer,
+which the base model never does (see sample 08).
+
+Below is an instruction that describes a task, paired with an input that provides further context. Write a response that appropriately completes the request.
+
+### Instruction:
+What happened at the Battle of Mohács in 1526, and what became of King Louis II?
+
+### Input:
+Hungary > History > Ottoman wars (1526–1699)
+
+### Response:
+The Ottomans decisively defeated the Hungarian army, and King Louis II died while fleeing.<|end_of_text|>

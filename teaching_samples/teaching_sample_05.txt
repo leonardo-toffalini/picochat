@@ -1,0 +1,97 @@
+==============================================================================
+TEACHING SAMPLE 05: A real raw response from the chosen model
+==============================================================================
+
+Step 2 of the pipeline: what came back
+Source: data/batches/batch_20261208-211040/results.jsonl, request instruct-20261208211040-0004-015586
+Model: gpt-6.2-sol   tokens: 1356 in, 1507 out
+
+This is the unedited reply to the prompt in sample 03 (the section from sample 01).
+It is plain text: 20 tasks separated by ###. The next step (sample 06) has to parse
+this text back into clean (instruction, output) pairs.
+
+----- raw response -----
+###
+*1.* Instruction: What happened at the Battle of Mohács in 1526, and what became of King Louis II?
+*1.* Output: The Ottomans decisively defeated the Hungarian army, and King Louis II died while fleeing.
+###
+*2.* Instruction: Identify the two men elected king by rival groups of Hungarian nobles after Louis II’s death, and specify which man belonged to the Habsburg dynasty.
+*2.* Output: John Zápolya and Ferdinand I were both elected king. Ferdinand I belonged to the Habsburg dynasty.
+###
+*3.* Instruction: Match each territory—Royal Hungary, the Principality of Transylvania, and the Pashalik of Buda—to its location in the divided Hungarian kingdom after 1541: northwest, east, or center.
+*3.* Output:
+- Royal Hungary — northwest
+- Principality of Transylvania — east
+- Pashalik of Buda — center
+###
+*4.* Instruction: Reorder these events from earliest to latest: the Holy League retakes Buda, the Ottomans conquer Buda, and the Ottomans win at Mohács. Add the year of each event.
+*4.* Output:
+1. 1526 — The Ottomans win at Mohács.
+2. 1541 — The Ottomans conquer Buda.
+3. 1686 — The Holy League retakes Buda.
+###
+*5.* Instruction: Explain “suzerainty” in plain English using the Principality of Transylvania’s relationship with the Ottoman Empire as an example.
+*5.* Output: Suzerainty means that a stronger power has overarching authority over a territory that still governs many of its own affairs. Transylvania had its own government but recognized Ottoman overlordship.
+###
+*6.* Instruction: Correct the historical error in this sentence without adding another sentence: “The Habsburgs reconquered Buda in 1686 with an army drawn exclusively from Austria.”
+*6.* Output: The Holy League reconquered Buda in 1686 with a multinational army of more than 74,000 men.
+###
+*7.* Instruction: How many years elapsed between the Ottoman capture of Buda in 1541 and the Holy League’s recapture of the city in 1686? Show the subtraction.
+*7.* Output: 1686 − 1541 = 145 years.
+###
+*8.* Instruction: Label each development as political, religious, or demographic: the election of rival kings after Mohács, the return of most of the kingdom to Catholicism, and the settlement of German communities in several areas.
+*8.* Output:
+- Election of rival kings — political
+- Return of most of the kingdom to Catholicism — religious
+- Settlement of German communities — demographic
+###
+*9.* Instruction: Draft a museum label of no more than 40 words explaining why 1541 was a turning point for Hungary.
+*9.* Output: **Hungary Divided, 1541**  
+After the Ottomans captured Buda, Hungary split into three regions: Habsburg-ruled Royal Hungary in the northwest, the Principality of Transylvania in the east, and Ottoman territory centered on Buda.
+###
+*10.* Instruction: Who carried out the last raid into Hungary by Ottoman vassals from Crimea, and in what year did it occur?
+*10.* Output: Crimean Tatars carried out the raid in 1717.
+###
+*11.* Instruction: Contrast the political status of Royal Hungary with that of Transylvania after the Ottoman conquest of Buda in 1541.
+*11.* Output: Royal Hungary was ruled directly by the Habsburgs as kings of Hungary. Transylvania was a separate principality that governed its own affairs under Ottoman suzerainty and later came under Habsburg suzerainty.
+###
+*12.* Instruction: Complete this sentence with the historical name of the settlers: “The German settlers whom the Austrian-Habsburg government settled in various parts of Hungary were known as the ______.”
+*12.* Output: Danube Swabians.
+###
+*13.* Instruction: Turn these notes into one grammatical sentence: “prolonged warfare; widespread devastation; slower population growth; many small settlements disappeared.”
+*13.* Output: Prolonged warfare devastated much of Hungary, slowed population growth, and led to the disappearance of many small settlements.
+###
+*14.* Instruction: Devise a multiple-choice question that tests what the Habsburg Counter-Reformation accomplished in seventeenth-century Hungary. Provide three options and mark the correct one.
+*14.* Output: **What was a major religious outcome of the Habsburg Counter-Reformation in seventeenth-century Hungary?**
+
+A. Most of the kingdom returned to Catholicism.  
+B. Most of the kingdom converted to Islam.  
+C. Most of the kingdom adopted Eastern Orthodoxy.
+
+**Correct answer: A.**
+###
+*15.* Instruction: Extract the year, opposing sides, and winner from this statement and return them as a JSON object: “At Mohács in 1526, the Ottoman army decisively defeated the Hungarian army.”
+*15.* Output:
+```json
+{
+  "year": 1526,
+  "opposing_sides": ["Ottoman army", "Hungarian army"],
+  "winner": "Ottoman army"
+}
+```
+###
+*16.* Instruction: Assess this claim: “The Holy League’s recapture of Buda in 1686 immediately ended Ottoman rule in the entire Kingdom of Hungary.” Give the year by which Ottoman rule had ended.
+*16.* Output: The claim is false. The recapture of Buda was a major turning point, but Ottoman rule in the Kingdom of Hungary was not fully ended until 1718.
+###
+*17.* Instruction: Invent a short newspaper headline announcing the Holy League’s recapture of Buda, then add a one-sentence subheading that names the year and emphasizes the army’s multinational character.
+*17.* Output: **Holy League Retakes Buda**  
+In 1686, a multinational army of more than 74,000 men recaptured the city from the Ottomans.
+###
+*18.* Instruction: Distinguish between the Habsburg government’s treatment of Serbs and other Slavs and its treatment of Hungarians when resettling the southern Carpathian Basin after the Ottoman wars.
+*18.* Output: The government settled large groups of Serbs and other Slavs in the depopulated south. Hungarians, by contrast, were not allowed to settle or resettle there.
+###
+*19.* Instruction: Paraphrase this statement for a middle-school reader: “The ethnic composition of Hungary was fundamentally changed as a consequence of the prolonged warfare with the Turks.”
+*19.* Output: The long wars with the Ottomans greatly changed which groups of people lived in Hungary.
+###
+*20.* Instruction: In two sentences, connect the devastation caused by the Ottoman wars in Hungary to the later change in the kingdom’s population.
+*20.* Output: Years of war destroyed many small settlements and left large areas, especially in the south, sparsely populated. The Habsburg government then settled Serbs and other Slavs in the south and German communities in various parts of Hungary, changing the kingdom’s ethnic makeup.
