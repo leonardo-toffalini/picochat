@@ -1,0 +1,3 @@
+Austria-Hungary > Infrastructure > Telecommunications > Telegraph
+The first telegraph connection (Vienna—Brno—Prague) had started operation in 1847. In Hungarian territory the first telegraph stations were opened in Pressburg (Pozsony, today's Bratislava) in December 1847 and in Buda in 1848. The first telegraph connection between Vienna and Zagreb was constructed in 1850.
+Austria subsequently joined a telegraph union with German states. In the Kingdom of Hungary, 2,406 telegraph post offices operated in 1884. By 1914 the number of telegraph offices reached 3,000 in post offices and further 2,400 were installed in the railway stations of the Kingdom of Hungary.

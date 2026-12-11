@@ -1,0 +1,3 @@
+Hungarian Revolution of 1848 > Szemere government and Regent-President Lajos Kossuth > Relations with the Nationalities > Transylvanian Saxons
+In the first days of October 1848, Stephan Ludwig Roth considered that there were two options for the Saxons: The first is to side with the Hungarians, and thus turn against the Romanians and the empire; the second is to side with the Romanians, and thus support the empire against the Hungarians. In this choice, the Romanians and Hungarians are incidental factors. The most important principle is that of a united empire, for it guarantees the extension of Austria's proclaimed constitution.
+The Transylvanian Saxons rejected the incorporation of Transylvania into Hungary.

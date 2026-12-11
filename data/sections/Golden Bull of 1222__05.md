@@ -1,0 +1,5 @@
+Golden Bull of 1222 > Main points of the Bull
+King Andrew II 
+"We have also decreed that if We or any of our successors should at any time seek to go against this settlement, both the bishops and the retainers and the nobles of the kingdom, in common or in singularly, now and in the future, have by this authority for ever more the freedom to resist and speak against Us and our successors, without the taint of infeidelity.
+
+Given by the hand of Cletus, chancellor of our court and dean of the church of Eger, in the year of the Incarnation of the World 1222, when the venerable John the Archbishop of Esztergom, the venerable Ugrin the archbishop of Kalocsa, Deserius the Bishop of Csanád, Robert (Bishop) of Veszprém, Thomas (Bishop) of Eger, Stephen (Bishop) of Zagreb, Alexander (Bishop) of Várad, Bartholomew (Bishop) of Pécs, Cosmas (Bishop) of Győr and Briccius (Bishop) of Vác, in the seventeenth year of Our reign."

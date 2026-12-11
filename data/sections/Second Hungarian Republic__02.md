@@ -1,0 +1,5 @@
+Second Hungarian Republic > History > Hyperinflation
+The combination of high demand for finance to pay war reparations with a very weak system of tax collection meant that during 1945 and 1946, the national currency, the pengő, would be destroyed by the most ruinous hyperinflation in recorded history. The hyperinflation was largely due to the inability of tax revenues to pay the country’s war debts, but some historians argue it was a deliberate policy of the Soviet Union to destroy Hungary’s middle class. The only way to restore sanity to the economy was a new currency, so the forint was introduced in 1946.
+
+German deportation
+Between 1946 and 1948, half of Hungary's ethnic German minority (around 250,000 people) were deported to Germany and there was a forced "exchange of population" between Hungary and Czechoslovakia.

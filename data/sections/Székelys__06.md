@@ -1,0 +1,3 @@
+Székelys > Literature
+Áron Tamási, a 20th-century Székely writer from Lupeni, Harghita, wrote many novels about the Székely which set universal stories of love and self-individuation against the backdrop of Székely village culture. Other Székely writers include the folklorist Elek Benedek, the novelist József Nyírő and the poet Sándor Kányádi.
+In the novel Dracula by Bram Stoker, the title character Dracula declares himself to be a Székely.

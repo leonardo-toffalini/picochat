@@ -1,0 +1,2 @@
+Reformation in the Kingdom of Hungary
+The Reformation in the Kingdom of Hungary started around 1520 and resulted in the conversion of many Hungarians from Roman Catholicism to a Protestant denomination by the end of the 16th century. Hungary was a Central European regional power in the late 15th century. It was a multiethnic composite monarchy with a significant non-Catholic, predominantly Greek Orthodox, population.

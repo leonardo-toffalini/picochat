@@ -1,0 +1,2 @@
+Austria-Hungary > Infrastructure > Rail transport
+By 1913, the combined length of the railway tracks of the Austrian Empire and Kingdom of Hungary reached 43,280 kilometres (26,890 miles). In Western Europe only Germany had more extended railway network (63,378 km, 39,381 mi); the Austro-Hungarian Empire was followed by France (40,770 km, 25,330 mi), the United Kingdom (32,623 km, 20,271 mi), Italy (18,873 km, 11,727 mi) and Spain (15,088 km, 9,375 mi).

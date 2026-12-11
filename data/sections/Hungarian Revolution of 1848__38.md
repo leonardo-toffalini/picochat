@@ -1,0 +1,8 @@
+Hungarian Revolution of 1848 > War of Independence > Summer Campaign > Battles between the armies
+Görgei launched a preemptive attack, leading to battles at Szered, Csorna, and Zsigárd. In the Battle of Pered (June 20–21), initial Hungarian success was reversed by disorganized coordination and Russian reinforcements.
+
+Haynau then defeated Poeltenberg in the Battle of Győr (June 28), and Kmety in the Battle of Ihász. Görgei’s smaller army halted Haynau in the Second Battle of Komárom (July 2), but Görgei was wounded and absent from the failed Third Battle of Komárom (July 11), which aimed to open a path to southern Hungary.
+
+Disputes resurfaced between Kossuth and Görgei, especially over the Declaration of Independence. Görgei blamed it for the Russian invasion and even contemplated reversing it. 
+On June 26, Görgei proposed the concentration of troops at Komárom and defeating Haynau there before the arrival of the Russians. However, the government ordered a concentration at Szeged without informing him. Believing Görgei had disobeyed him, Kossuth dismissed him from command of the troops. However, the Hungarian officers opposed this decision, forcing Kossuth to allow Görgei to continue commanding the Army of the Upper Danube until they reached Szeged.
+After the Komárom breakthrough failed, Görgei marched east to avoid Russian control. Clashing with Paskevich in the Second Battle of Vác (July 15–17), Görgei maneuvered behind Russian lines, forcing Paskevich to abandon his southern advance. Winning smaller battles (e.g., the Battle of Gesztely), Görgei reached Arad by August 9—days ahead of the Russians—creating a chance to unite with southern forces.

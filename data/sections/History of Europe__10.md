@@ -1,0 +1,2 @@
+History of Europe > Early modern Europe
+Early modern Europe spans the centuries between the Middle Ages and the Industrial Revolution. The period includes the rapid spread of mechanical movable-type printing, the Age of Discovery, the Protestant Reformation, the European colonisation of the Americas, the Scientific Revolution, the disastrous Thirty Years' War and the emergence of the five great European powers.

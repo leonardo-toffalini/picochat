@@ -1,0 +1,5 @@
+Hungarians > History > 4th century to c. 830
+In the 4th and 5th centuries AD, Ugric-speakers moved to the west of the Ural Mountains, to the area between the southern Ural Mountains and the Volga River, known as Bashkiria (Bashkortostan) and Perm Krai.
+Oghuric-speaking peoples from Inner Asia migrated to the Pontic-Caspian steppe around the mid-5th century.
+In the early 8th century, some Ugric-speakers moved to the Don River, to an area between the Volga, Don and the Seversky Donets rivers. Those around the Don River were subordinates of the Khazar Khaganate.
+Tradition holds that the Hungarians were organized in a confederacy of seven tribes: Jenő, Kér, Keszi, Kürt-Gyarmat, Megyer, Nyék, and Tarján. Most of the tribal names are believed to be of Turkic origin. The Hungarians neighboured the Oghuric Bulgars on the Pontic-Caspian Steppe, with cooperation in gardening, cattle breeding and agriculture.

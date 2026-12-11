@@ -1,0 +1,3 @@
+Economy of Hungary > Sectors > Services > Tourism
+Tourism remains a key sector for the Hungarian economy. In 2023, the country received 16.2 million international tourists, with tourism revenues reaching €7.1 billion, showing a strong recovery to pre-pandemic levels. One of Hungary's top tourist destinations is Lake Balaton, the largest freshwater lake in Central Europe, with a number of 1.2 million visitors in 2008. The most visited region is Budapest, the Hungarian capital attracted 3.61 million visitors in 2008.
+Hungary was the world's 24th most visited country in 2011. The Hungarian spa culture is world-famous, with thermal baths of all sorts and over 50 spa hotels located in many towns, each of which offer a wide range of medical and beauty treatments as well.

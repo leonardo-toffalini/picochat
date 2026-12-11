@@ -1,0 +1,2 @@
+Hungarian Revolution of 1848 > War of Independence > Spring Campaign > Results of the Spring Campaign
+By early March, Hungary controlled only eastern regions. By 14 June, nearly the entire country was liberated, except for Croatia, Syrmia, the Central Transylvanian Mountains, and a few fortresses. The territory under Hungarian control grew from 95,000 to 250,000 km²—an impressive achievement against Europe’s second-largest empire.

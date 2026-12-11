@@ -1,0 +1,2 @@
+Hungarian Revolution of 1848 > War of Independence > Autumn Campaign > Operations in southern Hungary
+After uprisings in Arad and Temesvár, Serbian-Austrian forces grew to 40,000 men and 160 cannons, facing 28,000 Hungarians with 106 cannons. Despite being outnumbered, the Hungarians triumphed in the Battle of Törökbecse–Óbecse–Nagykikinda. Peace talks failed in late November, and no major fighting occurred in Bácska by year’s end.

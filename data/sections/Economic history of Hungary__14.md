@@ -1,0 +1,3 @@
+Economy of Hungary > Sectors > Services
+The tertiary (service) sector is the largest component of the Hungarian economy, accounting for approximately 65.5% of GDP in 2023 and employing over 63% of the workforce. Located in the heart of Central Europe, the country's geostrategic position has been a key factor in the growth of its service sector, attracting investment in logistics, finance, and business services.
+Hungary's economy is heavily reliant on foreign trade. In 2023, the total value of goods exports was €149.2 billion, while imports stood at €139.4 billion, resulting in a trade surplus of €9.8 billion. The vast majority of this trade is with other European Union member states, with Germany being the most significant trading partner.

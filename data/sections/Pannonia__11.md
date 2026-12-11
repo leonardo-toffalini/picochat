@@ -1,0 +1,2 @@
+Pannonia > Economy > Slavery
+Slavery held a less important role in Pannonia's economy than in earlier established provinces. Rich civilians had domestic slaves do the housework while soldiers who had been awarded with land had their slaves cultivate it. Slaves worked in workshops primarily in western cities for rich industrialist. In Aquincum, they were freed in a short time.

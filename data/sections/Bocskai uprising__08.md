@@ -1,0 +1,3 @@
+Bocskai uprising > Uprising > Intervention of Giorgio Basta
+Giorgio Basta, whose armies had successfully fought the Ottomans, marched from Esztergom against Bocskai's insurgents. Balázs Németi attacked him with his soldiers and peasant insurgents at Osgyán, but had been captured and executed by Basta.
+After his victory in Osgyán, Basta marched to Edelény and the valley near Ládbesenyő; he was surrounded by Bocskai's armies and Turkish auxiliary troops. Although Basta burned his supplies, but two days later he found a weak link in the direction of Kassa. Kassa, defended by Miklós Segnyei's Hajduks, repelled him. Basta then marched to Eperjes, where he remained until April 1605.

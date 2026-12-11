@@ -1,0 +1,2 @@
+Hungarian–Ottoman Wars > Crusade of Nicopolis
+The Battle of Nicopolis (25 September 1396) is thought to be the first military encounter between Hungary and the Ottoman Empire, where a broad coalition force of Christian monarchs and European military commanders including the Knights Hospitaller was comprehensively annihilated by the Ottoman army under the capable command of their 4th Sultan, Bayezid the Thunderbolt .

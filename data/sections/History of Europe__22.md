@@ -1,0 +1,2 @@
+History of Europe > Long 19th century > New Imperialism
+The Scramble for Africa was the colonisation of Africa from the mid-1870s to World War I by seven Western European powers (Belgium, France, Germany, Italy, Portugal, Spain and the United Kingdom) enabled by new technologies including steamships, railways and telegraphs. The United Kingdom combined naval supremacy and economic and other influence to build a global empire – the largest empire in human history (comprising more than 25% of all land on the planet in 1920) – on which "the sun never set".

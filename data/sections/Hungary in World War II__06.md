@@ -1,0 +1,2 @@
+Hungary in World War II > Territorial expansion > Occupation and annexation of Yugoslav territories
+After invading Yugoslavia on 11 April 1941, Hungary annexed sections of Baranja, Bačka, Međimurje, and Prekmurje. The returned territories – 11,417 km2 – had a population of 1,025,508 which comprised 36.6% Hungarians, 19% Germans, 16% Serbs and 28.4% others. Nearly one year later the Novi Sad raid was conducted initially targeting Partisan resistance, while between 1944–45, it was followed by the purges by the Partisan movement.

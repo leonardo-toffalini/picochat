@@ -1,0 +1,2 @@
+Huns > Empire and rule > Subject peoples
+The Huns ruled over numerous other groups, including Goths, Gepids, Sarmatians, Heruli, Alans, Rugii, Suevi, and Sciri, alongside other groups where they occasionally asserted control. Peter Heather suggests that some of these groups were resettled along the Danube by the Huns. Subject peoples of the Huns were led by their own kings. Those recognized as ethnic Huns appear to have had more rights and status, as evidenced by the account of Priscus.

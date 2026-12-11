@@ -1,0 +1,2 @@
+Holy Crown of Hungary > Type
+The Crown is a coronation crown, which should be worn only on the occasion of a coronation, and for the rest of the time two crown guards (koronaőr) guard it. Apart from this, there are only two other people who can touch it, the nádorispán (the highest secular title), who puts it onto a pillow during the coronation, and the Archbishop of Esztergom (primate of Hungary, the highest ecclesiastical title), who places it on the head of the king.

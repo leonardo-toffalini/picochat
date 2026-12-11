@@ -1,0 +1,6 @@
+Kingdom of Hungary > Names
+The Latin forms Regnum Hungariae or Ungarie (Regnum meaning kingdom); Regnum Marianum (Kingdom of Mary); or simply Hungaria, were the names used in official documents in Latin from the beginning of the kingdom to the 1840s.
+The German name (Königreich Ungarn) was used officially from 1784 to 1790; it was used again between 1849 and the 1860s.
+The Hungarian name (Magyar Királyság) was used in the 1840s, and then again from the 1860s to 1946. The unofficial Hungarian name of the kingdom was Magyarország, which is still the colloquial, and also the official name of Hungary.
+The names in the other native languages of the kingdom were: Polish: Królestwo Węgier, Romanian: Regatul Ungariei, Serbian: Kraljevina Ugarska, Croatian: Kraljevina Ugarska, Slovene: Kraljevina Ogrska, Slovak: Uhorské kráľovstvo, and Italian (for the city of Fiume), Regno d'Ungheria.
+In Austria-Hungary (1867–1918), the unofficial name Transleithania was sometimes used to denote the regions of the Kingdom of Hungary. Officially, the term Lands of the Crown of Saint Stephen was included for the Hungarian part of Austria-Hungary, although this term was also in use prior to that time.

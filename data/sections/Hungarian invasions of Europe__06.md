@@ -1,0 +1,2 @@
+Hungarian invasions of Europe > Aftermath
+The Hungarians were the last invading people to establish a permanent presence in Central Europe. Paul K. Davis writes, the "Magyar defeat (at the Battle of Lechfeld) ended more than 90 years of their pillaging western Europe and convinced survivors to settle down, creating the basis for the state of Hungary." In the following centuries, the Hungarians adopted western European forms of feudal military organization, including the predominant use of heavily armored cavalry.

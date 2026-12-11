@@ -1,0 +1,3 @@
+Hungarian Revolution of 1956 > Uprising and Revolution > Interlude > Austrian response
+The events resulted in the first-time interpretation of Austria's neutrality, which was adopted a year earlier, in 1955, with the Austrian State Treaty. Both armed Hungarians and Soviet troops were instructed to fully respect Austria's territorial integrity. One Soviet soldier was shot dead after crossing into Austria.
+Meanwhile, refugees and humanitarian aid could freely traverse the border. Austria temporarily housed about 180.000 Hungarian refugees and sent medication shipments.

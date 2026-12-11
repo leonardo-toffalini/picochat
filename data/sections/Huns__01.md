@@ -1,0 +1,2 @@
+Huns > Origin > Roman-era sources
+Most typically, Roman writers' attempts to elucidate the origins of the Huns simply equated them with earlier steppe peoples. Roman writers repeated a tale that the Huns had entered the domain of the Goths while they were pursuing a wild stag, or else one of their cows that had escaped, across the Kerch Strait into Crimea. Discovering the land fertile, they then attacked the Goths. Jordanes's Getica relates that the Goths held the Huns to be offspring of "unclean spirits" and Gothic witches (Getica 24:121).

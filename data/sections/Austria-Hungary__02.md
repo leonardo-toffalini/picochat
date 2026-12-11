@@ -1,0 +1,7 @@
+Austria-Hungary > Name and terminology > k. u. k. monarchy
+The state used internally the names k. u. k. Monarchie (English: k. u. k. monarchy) (in detail German: Kaiserliche und königliche Monarchie Österreich-Ungarn; Hungarian: Császári és Királyi Osztrák–Magyar Monarchia).
+From 1867 onwards, the abbreviations heading the names of official institutions in Austria–Hungary reflected their responsibility:
+
+k. u. k. (kaiserlich und königlich or Imperial and Royal) was the label for institutions common to both parts of the monarchy, e.g., the k.u.k. Kriegsmarine (Navy) and, during the war, the k.u.k. Armee (Army). The common army changed its label from k.k. to k.u.k. only in 1889 at the request of the Hungarian government.
+K. k. (kaiserlich-königlich) or Imperial-Royal was the term for institutions of Cisleithania (Austria); "royal" in this label referred to the Crown of Bohemia.
+K. u. (königlich-ungarisch) or M. k. (Magyar királyi) ("Royal Hungarian") referred to Transleithania, the lands of the Hungarian crown. In the Kingdom of Croatia and Slavonia, the autonomous institutions used k. (kraljevski) ("Royal"), since according to the Croatian–Hungarian Settlement, the only official language in Croatia and Slavonia was Croatian, and the institutions were "only" Croatian.

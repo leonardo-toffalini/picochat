@@ -1,0 +1,2 @@
+Ottoman–Habsburg wars > Great Turkish War > Siege of Vienna
+In 1683, after 15 months of mobilizing forces, the Grand Vizier reached Vienna to find the city well defended and prepared. Worst for the Vizier were the numerous alliances established by the Austrians, including with Sobieski. When the siege of Vienna began in 1683, Sobieski and his coalition of Germans and Poles arrived just as Vienna's defense was becoming untenable. In one of history's truly decisive battles, and simultaneously the Ottomans' high watermark; they were defeated and the siege lifted.

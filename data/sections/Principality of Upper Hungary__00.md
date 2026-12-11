@@ -1,0 +1,2 @@
+Principality of Upper Hungary
+The Principality of Upper Hungary (Hungarian: Felső-Magyarországi Fejedelemség; Slovak: Hornouhorské kniežatstvo; Turkish: Orta Macar) was a short-lived vassal state of the Ottoman Empire ruled by Emeric Thököly. It encompassed most of present-day Slovakia, part of present-day northeastern Hungary, and small parts of present-day western Ukraine and northern Romania.

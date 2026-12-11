@@ -1,0 +1,3 @@
+Principality of Hungary > History > Military achievements
+The principality as a warrior state, with a new-found military might, conducted vigorous raids ranging widely from Constantinople to central Spain. Three major Frankish imperial armies were defeated decisively by the Hungarians between 907 and 910.
+The Hungarians succeeded in extending the de jure Bavarian-Hungarian border to the River Enns (until 955), after the Battle of Pressburg in 907, a western army did not attack Hungary for more than 100 years until 1030. The intermittent Hungarian campaigns lasted until 970, but two military defeats in 955 (Lechfeld) and 970 (Arcadiopolis) marked a shift in the evolution of the Hungarian principality.

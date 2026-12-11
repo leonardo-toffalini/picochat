@@ -1,0 +1,2 @@
+Huns > Lifestyle and economy > Connections to the Silk Road
+Christopher Atwood has suggested that the purpose of the original Hunnic incursion into Europe may have been to establish an outlet to the Black Sea for the Sogdian merchants under their rule, who were involved in the trade along the Silk Road to China. Atwood notes that Jordanes describes how the Crimean city of Cherson, "where the avaricious traders bring in the goods of Asia", was under the control of the Akatziri Huns in the sixth century.

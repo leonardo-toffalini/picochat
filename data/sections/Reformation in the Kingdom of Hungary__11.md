@@ -1,0 +1,2 @@
+Reformation in the Kingdom of Hungary > Impacts > Interreligious relations
+Honter' successor as town pastor in Kronstadt, Valentin Wagner, published a catechism in Greek, in preparation to an intensive dialogue with the Orthodox Church. He made references to Basil of Caesarea, Epiphanius of Salamis and other Church Fathers highly esteemed by the Orthodox community, but he proposed them not to hail Mary the Virgin as "God-bearer", but call her "Son-bearer".

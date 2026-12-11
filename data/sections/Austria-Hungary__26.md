@@ -1,0 +1,12 @@
+Austria-Hungary > Education > Notable scientists of Austria-Hungary
+Scientists of various nationalities who lived and received their education in Austria-Hungary made a significant contribution to the development of various fields of world science. Notable figures in science include:
+
+Germans (Austrians): physicist Ludwig Boltzmann, physicist and philosopher Ernst Mach, geologist Eduard Suess, physicist Christian Doppler, zoologist Konrad Lorenz, physicist Erwin Schrödinger and Victor Franz Hess, philosopher Ludwig Wittgenstein, physicist Lise Meitner, physicist Franz Serafin Exner, physicist Johann Josef Loschmidt, engineer and inventor Viktor Kaplan, philosopher Alexius Meinong, physician Julius Wagner-Jauregg, and many others.
+Hungarians: obstetrician Ignaz Semmelweis, physician Mór Kaposi, physicist Loránd Eötvös, engineer Ányos István Jedlik, physicist Leó Szilárd, chemist George de Hevesy, biochemist Albert Szent-Györgyi;
+Czechs and Slovaks: biologist and geneticist Gregor Mendel, biologist Jan Evangelista Purkyně, mathematician Eduard Čech, chemist Zdenko Hans Skraup, philosopher, sociologist and future President of Czechoslovakia Tomáš Garrigue Masaryk, chemist Jaroslav Heyrovský, engineer František Křižík, astronomer Milan Rastislav Štefánik, engineer Aurele Boleslav Stodola, engineers and inventors Jozef Murgaš and Ján Bahýľ, inventor Štefan Banič;
+Poles: mathematician Stefan Banach, physicist Marian Smoluchowski, chemists Karol Stanisław Olszewski and Zygmunt Florenty Wróblewski, physiologist Napoleon Cybulski, bacteriologist Rudolf Weigl, mathematician Hugo Steinhaus, ethnographer Oskar Kolberg, philosophers of the Lwów–Warsaw school (Kazimierz Twardowski, Jan Łukasiewicz, Kazimierz Ajdukiewicz, Tadeusz Kotarbiński, and others).
+Ukrainians: physicist Ivan Puluj, biochemist Ivan Horbachevsky, mathematician Volodymyr Levytskyi, geographer Stepan Rudnytskyi;
+Slovenians: mathematician and physicist Jožef Stefan, chemist and physician Fritz Pregl;
+Serbs and Croats: physicist and inventor Nikola Tesla, physicist Mihajlo Pupin, astronomer, climatologist and geophysicist Milutin Milanković, geologist Andrija Mohorovičić, chemist Franjo Hanaman, geologist and paleontologist Dragutin Gorjanović-Kramberger;
+Romanians: biologist Victor Babeș, aircraft designer Aurel Vlaicu;
+Jews: chemist and immunologist Karl Landsteiner, psychologist Sigmund Freud, otorhinolaryngologist Robert Bárány.

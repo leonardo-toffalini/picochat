@@ -1,0 +1,8 @@
+Kingdom of Hungary > History > Middle Ages > High Middle Ages > 13th century: Mongol invasion and recovery
+In 1222, Andrew II issued the Golden Bull which laid down the principles of law.
+In 1241, Hungary was invaded by the Mongols and while the first minor battles with Subutai's vanguard probes ended in seeming Hungarian victories, the Mongols finally destroyed the combined Hungarian and Cuman armies at the Battle of Mohi. The Mongol invasions ultimately resulted in the death of 15-25% of Hungary's population, some 300,000-500,000 people in total. In 1242, after the end of the Mongol invasion, numerous fortresses to defend against future invasion were erected by Béla IV of Hungary. In gratitude, the Hungarians acclaimed him as the "Second Founder of the Homeland", and the Hungarian Kingdom again became a considerable force in Europe.
+
+In 1260 Béla IV lost the War of the Babenberg Succession, his army was defeated at the Battle of Kressenbrunn by the united Bohemian forces. However, in 1278, Ladislaus IV of Hungary and Austrian troops fully destroyed the Bohemian army at the Battle on the Marchfeld.
+
+Late Middle Ages
+The Árpád dynasty died out in 1301 with the death of Andrew III. Subsequently, Hungary was ruled by the Angevins until the end of the 14th century, and then by several non-dynastic rulers – notably Sigismund, Holy Roman Emperor and Matthias Corvinus – until the early 16th century.

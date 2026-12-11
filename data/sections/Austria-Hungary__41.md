@@ -1,0 +1,3 @@
+Austria-Hungary > Infrastructure > Inland waterways and river regulation
+The first Danubian steamer company, Donaudampfschiffahrtsgesellschaft (DDSG), was the world's largest inland shipping company until the collapse of Austria-Hungary.
+In 1900 the engineer C. Wagenführer drew up plans to link the Danube and the Adriatic Sea by a canal from Vienna to Trieste. It was born from the desire of Austria–Hungary to have a direct link to the Adriatic Sea but was never constructed.

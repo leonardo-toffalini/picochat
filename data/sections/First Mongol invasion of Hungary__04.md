@@ -1,0 +1,2 @@
+First Mongol invasion of Hungary > Invasion
+Five separate Mongol armies invaded Hungary in 1241. The main army under Batu and Subutai crossed through the Verecke Pass. The army of Kadan and Büri crossed through the Borgói Pass. Two smaller forces under Böchek and the noyan Bogutai respectively entered Hungary from the southeast. The army that had invaded Poland under Orda and Baidar invaded Hungary from the northwest.

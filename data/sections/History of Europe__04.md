@@ -1,0 +1,2 @@
+History of Europe > Classical antiquity
+Classical antiquity, also known as the classical era, classical period, classical age, or simply antiquity, is the period between the 8th century BC and the 5th century AD during which the interwoven civilizations of ancient Greece and ancient Rome, known together as the Greco-Roman world and centered on the Mediterranean Basin, flourished and influenced Europe, North Africa, and West Asia.

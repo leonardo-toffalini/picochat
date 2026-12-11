@@ -1,0 +1,2 @@
+Principality of Upper Hungary > Establishment and later history
+The principality was established on 19 November 1682. The polity agreed to pay 20,000 gold coins to the Ottomans annually. In 1685 Thököly was defeated at the Battle of Eperjes (present-day Prešov) and the Turks imprisoned him because of his previous negotiations with Leopold therefore his realm ceased to exist.

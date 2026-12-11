@@ -1,0 +1,5 @@
+Gepids > History > Fall and last records
+The Gepids were finally overrun by the Avars in the 567 Lombard-Gepid war. Many Gepids followed Alboin to Italy in 568 according to Paulus Diaconus, but many remained in the area of their old kingdom.
+In 630, Theophylact Simocatta reported that the Byzantine Army entered the territory of the Avars and attacked a Gepid feast, capturing 30,000 Gepids (they met no Avars).
+Recent excavation by the Tisza River at Szolnok brought up a Gepid nobleman from an Avar period grave who was also wearing Turkic-Avar pieces next to the traditional Germanic clothes in which he was buried.
+In the eighth century, Paul the Deacon lists Gepid, Bulgarian, Sarmatian, Pannonian, Suabian and Norican villages in Italy but we do not know if Paul means in his own day or is simply lifting the phrase from an older source.

@@ -1,0 +1,6 @@
+Hungarian Revolution of 1848 > War of Independence > Summer Campaign > Fights in Transylvania and southern Hungary
+In June, Russian and Austrian forces invaded Transylvania. The Russians took Brassó and Nagybánya, while Clam-Gallas attempted a southern link-up. Bem, shifting forces south, drove out Clam-Gallas but lost to the Russian General Alexander von Lüders in the Battle of Segesvár (July 31), where the Hungarian national poet Sándor Petőfi died. Bem briefly rallied with a win in the Third Battle of Nagyszeben (Aug 5) but his last hopes to keep Transylvania were shattered by the Russians in the Battle of Nagycsűr and withdrew to Temesvár.
+Jelačić's arrival in early June led to successes like the Battle of Káty and the burning of Újvidék. However, his advance was halted with a defeat in the Battle of Kishegyes (July 14), forcing a retreat. Vécsey’s siege forced Arad’s surrender (July 1), but Temesvár remained in Austrian hands.
+
+Klapka’s counterattack at Komárom
+After Görgei’s departure, Klapka remained in Komárom. On August 3, in a surprise counterattack, he broke the siege, inflicted heavy losses, and advanced to Győr, sparking a brief uprising in Székesfehérvár. But the victory came too late to change the war’s outcome.

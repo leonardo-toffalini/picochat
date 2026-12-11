@@ -1,0 +1,2 @@
+Principality of Transylvania (1570–1711) > Demographics > Ruling system
+Until 1691 Transylvania was ruled by Unio Trium Nationum, the three state-constituting socio-ethnical entities termed "nations", consisting of the Hungarian nobility, the Saxon urban settlers, and the Székely peasant-soldiers, while a significant part of the general population, consisted of Orthodox Romanians, remained deprived of any civil and political rights.

@@ -1,0 +1,5 @@
+History of Hungary before the Hungarian conquest > Prehistory > Stone Age > Vértesszőlős, Homo heidelbergensis
+The oldest archaeological site which yielded evidence of human presence—human bones, pebble tools and kitchen refuse—in the Carpathian Basin was excavated at Vértesszőlős in Transdanubia in the 1960s. The Middle Pleistocene site was situated in calcareous tuff basins with a diameter of 3–6 meters (9.8–19.7 ft) that the nearby warm springs had formed. The site at Vértesszőlős was occupied five times between about 500,000 and 250,000 years ago.The occipital bone of an adult male Homo heidelbergensis, who is now known as "Samu", and a child's milk tooth were found. Tools of quartzite and silex pebbles collected at the nearby river were also found, as well as a fireplace with hearths made from crushed animal bones, with remains of wild horses, aurochs, bisons, red deer, deer, wolves, bears, and saber-toothed cats.
+
+Gap in the records
+There is a gap in the archaeological record, with no evidence of human presence between about 250,000 to 100,000 years ago.

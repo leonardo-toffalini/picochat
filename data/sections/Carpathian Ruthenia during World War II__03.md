@@ -1,0 +1,3 @@
+Carpathian Ruthenia during World War II > Transcarpathian Ukraine
+In October 1944, Carpathian Ruthenia was occupied by the Soviet army and the German and Hungarian military forces were expelled from the region. Merely two weeks after the entrance of the Soviet armed forces tens of thousands of Hungarian and German male civilians were deported to the death camp of Svaliava (Szolyva).
+With the assistance of the Soviet military administration, the territory was temporarily organised as an independent transitional state, namely Transcarpathian Ukraine (1944—1946), and it remained as such until the territorial dispute between Czechoslovakia and the Soviet Union was settled in 1946.

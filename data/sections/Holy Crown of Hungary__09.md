@@ -1,0 +1,2 @@
+Holy Crown of Hungary > Structure of the crown and its icons > The crown as a whole
+The form of the Holy Crown is identical to that of the kamelaukion-type crowns with closed tops, as introduced in the Byzantine Empire. The presence of multiple pictures is also typical of Byzantine crowns. When the intersecting bands were added to the corona graeca during the rule of Béla III, who had been brought up in Constantinople, the bands were decorated just as the corona graeca was, perhaps with the intention of imitating the Byzantine pattern.

@@ -1,0 +1,3 @@
+Kingdom of Hungary (1526–1867) > Royal Hungary (1526–1699) > Reformation
+The Reformation spread quickly, and by the early 17th century hardly any noble families remained Catholic. In Royal Hungary, the majority of the population became Lutheran by the end of the 16th century.
+Archbishop Péter Pázmány reorganized Royal Hungary's Roman Catholic Church and led a Counter-Reformation that reversed the Protestants' gains in Royal Hungary, using persuasion rather than intimidation. The Reformation caused rifts between Catholics, who often sided with the Habsburgs, and Protestants, who developed a strong national identity and became rebels in Austrian eyes. Chasms also developed between the mostly Catholic magnates and the mainly Protestant lesser nobles.

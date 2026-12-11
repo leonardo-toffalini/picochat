@@ -1,0 +1,2 @@
+Hungarian Reform Era
+The Hungarian Reform Era was a period of Hungarian history in the 19th century characterized by a distancing from Habsburg rule. Its beginning was marked by the reconvening of the Diet of Hungary of 1825 and the foundation of the Hungarian Academy of Sciences, later ending with the Hungarian Revolution in 1848.

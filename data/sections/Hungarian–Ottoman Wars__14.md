@@ -1,0 +1,2 @@
+Hungarian–Ottoman Wars > Campaigns of Suleiman the Magnificent, 1520–1566
+Suleiman the Magnificent resumed the war against Hungary by attacking the city of Belgrade, the same settlement that had defied Mehmed II over half a century earlier. Despite strong resistance, the city fell to Suleiman. In 1522 Suleiman took his army to a strategically successful siege of Rhodes, allowing the Knights Hospital to evacuate for the fort.

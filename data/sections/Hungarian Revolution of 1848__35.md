@@ -1,0 +1,8 @@
+Hungarian Revolution of 1848 > War of Independence > Spring Campaign > Operations on other fronts in April and May
+After General Bem’s victories, Romanian insurgents under Avram Iancu retreated to the Western Carpathians but remained a threat with 70,000 armed men. 
+
+Peace talks failed when a Hungarian guerilla leader, Imre Hatvani, with around 1000 men, entered Abrudbánya on 6 May, leading to Hatvani’s retreat. Between May 16–19, Hatvani repeated his attack, but with the same results. The Romanians took revenge of these attacks, by massacring 5,000 Hungarian civilians. On 30 May, when Avram Iancu tried to attack the Hungarian forces besieging Gyulafehérvár, he was repelled.
+
+In May, Bem and Perczel expelled Serbian and Austrian troops under General Malkowski from Bánát. The V Corps laid siege to Arad and Temesvár, but lacked resources for a full assault. Despite this, Hungarian forces pushed Austrians and Serbs back to Syrmia, securing most of Bács and Bánát, excluding Arad and Temesvár.
+On 24 March, Colonel Lajos Beniczky surprised the Austrians in the Raid on Losonc, causing a retreat and distracting Windisch-Grätz, which aided Görgei’s offensive. In April, Beniczky and Major Ármin Görgey captured towns across Upper Hungary. In the northeast, a Hungarian victory in the Battle of Podhering on 22 April stopped Austrian raids from Galicia.
+In Southern Transdanubia, Gáspár Noszlopy led a popular uprising starting on 19 April. With growing national support, he liberated Kaposvár by 1 May, achieved victories like the Battle of Barcs, and expelled Austrian and Croatian troops from Nagykanizsa. He organized new military units and produced cannons. By late May, most of the region was in Hungarian hands, except Baranya County.

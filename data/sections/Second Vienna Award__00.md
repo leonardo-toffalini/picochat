@@ -1,0 +1,2 @@
+Second Vienna Award
+The Second Vienna Award was the second of two territorial disputes that were arbitrated by Nazi Germany and Fascist Italy. On 30 August 1940, they assigned the territory of Northern Transylvania, including all of Maramureș and part of Crișana, from the Kingdom of Romania to the Kingdom of Hungary.

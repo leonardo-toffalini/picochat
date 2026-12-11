@@ -1,0 +1,2 @@
+Rákóczi's War of Independence > Foreign soldiers and participants > Denmark-Norway
+Denmark–Norway annually provided cavalry and infantry regiments to the Habsburg army, which stationed the Danish regiments in Hungary. That resulted in Danish soldiers fighting alongside the Habsburg army against the Hungarians (kurucs) and their allies. The Danish forces fought in eastern Hungary and Transylvania (Battle of Zsibó).

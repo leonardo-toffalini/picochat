@@ -1,0 +1,2 @@
+List of Hungarian monarchs > Kings of Hungary (1000–1918) > House of Jagiellon (1490–1526)
+King Louis II of Hungary died at Battle of Mohács in 1526. After the death of the Hungarian king, both the Hungarian noble Zápolya family and the Austrian Habsburg family claimed the whole kingdom. King John I from the Zápolya family ruled the Eastern Hungarian Kingdom, and King Ferdinand I from the Habsburg family ruled the western part of Kingdom of Hungary.

@@ -1,0 +1,3 @@
+Hungarian Revolution of 1848 > War of Independence > Winter Campaign > General situation and balance of power
+In December 1848, Austria sought to restore absolutism. Ferdinand V was replaced by Franz Joseph I, beginning efforts to revoke Hungary’s autonomy. Field Marshal Windisch-Grätz massed Austrian forces around Vienna, supported by Serbian, Transylvanian, and Croatian troops, totaling nearly 150,000 men and 350 guns. They aimed to seize Pest and Buda.
+Hungarian forces, led by General Artúr Görgei, held key fortresses like Komárom and Pétervárad. With around 100,000 troops and 300 cannons, Hungary sought to defend its borders and retain gains from the April Laws, despite lacking centralized command.

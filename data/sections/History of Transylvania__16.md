@@ -1,0 +1,2 @@
+History of Transylvania > Middle Ages > As part of the medieval Kingdom of Hungary > High Middle Ages > Teutonic Knights
+The German influence became more marked when, in 1211, King Andrew II of Hungary called on the Teutonic Knights to protect Transylvania in the Burzenland from the Cumans. After the order strengthened its grip on the territory and expanded it beyond Transylvania without authorisation, Andrew expelled the Knights in 1225.

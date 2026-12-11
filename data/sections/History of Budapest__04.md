@@ -1,0 +1,2 @@
+History of Budapest > 18th century
+During the 18th century, under the rule of Charles VI, Maria Theresia and her son Joseph II, Budapest was an insignificant provincial town. Vienna controlled the foreign affairs, defense, tariffs, and other functions of the government of the kingdom of Hungary. A mostly formal Diet, customarily called together every three years in Pozsony (Bratislava), ruled what was called "Royal Hungary".

@@ -1,0 +1,2 @@
+Hungarian State
+The Hungarian State (Hungarian: Magyar Állam, archaically Magyar Álladalom) was a short-lived unrecognised state that existed for 4 months in the last phase of the Hungarian Revolution of 1848–49.

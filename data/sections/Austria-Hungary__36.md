@@ -1,0 +1,2 @@
+Austria-Hungary > Infrastructure > Telecommunications > Electronic audio broadcasting
+The Telefon Hírmondó (Telephone Herald) news and entertainment service was introduced in Budapest in 1893. Two decades before the introduction of radio broadcasting, people could listen to political, economic and sports news, cabaret, music and opera in Budapest daily. It operated over a special type of telephone exchange system.

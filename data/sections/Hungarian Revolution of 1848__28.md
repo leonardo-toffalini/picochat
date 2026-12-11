@@ -1,0 +1,2 @@
+Hungarian Revolution of 1848 > War of Independence > Winter Campaign > Austrian invasion of northern Hungary
+Franz Schlik’s corps entered Hungary in early December, defeating Defense Minister Lázár Mészáros in the Battle of Kassa. Colonel György Klapka later took command and pushed Schlik back in battles at Tarcal, Bodrogkeresztúr, and Tokaj (January 22–31), protecting Debrecen. After his victory at Branyiszkó, Görgei joined Klapka in Kassa on February 10, forcing Schlik to retreat toward Central Hungary.

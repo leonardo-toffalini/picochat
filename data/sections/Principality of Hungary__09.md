@@ -1,0 +1,2 @@
+Principality of Hungary > Further theories
+Some historians believe that Prince Árpád's people were Turkic speakers and the Magyars had been in the Basin since 680s. Their main argument is that the newcomers' cemeteries are too small, indicating that the population was not big enough to make Magyar the dominant language in the Basin. However, it seems that Árpád led the Megyer tribe, and it would be tricky if the Megyer tribe would have spoken Bulgar Turkic. Of course, in principle anything may happen in a symbiosis.

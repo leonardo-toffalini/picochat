@@ -1,0 +1,2 @@
+Kingdom of Hungary (1920–1946) > Historical assessment
+There has been some debate as to what extent the Hungarian state of the 1930s and '40s can be classified as fascist. According to Richard Griffiths, the regime's increasing economic dependence on Germany, its passage of antisemitic legislation and its participation in exterminating local Jews all place it within the realm of international fascism.

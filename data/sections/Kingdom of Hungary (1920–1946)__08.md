@@ -1,0 +1,2 @@
+Kingdom of Hungary (1920–1946) > Dissolution
+Under Soviet occupation, the fate of the Kingdom of Hungary was already determined. A High National Council was appointed as the country's collective head of state until the monarchy was formally abolished on 1 February 1946. The regency was replaced by the Second Hungarian Republic. It was quickly followed by the creation of the Hungarian People's Republic.

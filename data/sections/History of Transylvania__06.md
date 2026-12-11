@@ -1,0 +1,7 @@
+History of Transylvania > Ancient history > Migration Period > Goths
+Before their withdrawal the Romans negotiated an agreement with the Goths in which Dacia remained Roman territory, and a few Roman outposts remained north of the Danube. The Thervingi, a Visigothic tribe, settled in the southern part of Transylvania, and the Ostrogoths lived on the Pontic–Caspian steppe.
+About 340, Ulfilas brought Acacian Arianism to the Goths in Guthiuda, and the Visigoths (and other Germanic tribes) became Arians.
+The Goths were able to defend their territory for about a century against the Gepids, Vandals and Sarmatians; however, the Visigoths were unable to preserve the region's Roman infrastructure. Transylvania's gold mines were unused during the Early Middle Ages.
+The Gothic presence in the area of Transylvania starts from the second half of the third century, after the Roman army withdrawal, a continued over the forth century. At the end of this the Gothic tribes left Transylvania, the settlements were abandoned without signs of destruction.
+
+This is how Theophanes Confessor describes the area under Gothic rule:There were at that time numerous extremely large Gothic tribes living beyond the Danube in the districts to the far north. Of these, four are particularly worthy of note, namely the Goths, the Visigoths, the Gepids, and the Vandals, who differ from one another in name alone and speak the same dialect. They all subscribe to the Arian heresy. After crossing the Danube in the time of Arkadios and Honorius, they were settled on Roman territory.

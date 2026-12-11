@@ -1,0 +1,2 @@
+Hungary in World War I
+At the outbreak of World War I in August 1914, Hungary was part of the Dual Monarchy of Austria-Hungary. Although there are no significant battles specifically connected to Hungarian regiments, the troops suffered high losses throughout the war as the Empire suffered defeat after defeat. The result was the breakup of the Empire and eventually, Hungary suffered severe territorial losses by the closing Trianon Peace Treaty.

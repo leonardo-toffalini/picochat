@@ -1,0 +1,4 @@
+Carpathian Ruthenia during World War II
+Carpathian Ruthenia (also called Carpatho-Rus, Subcarpathian Ruthenia, and Transcarpathia) was a region in the easternmost part of Czechoslovakia which in September 1938 became an autonomous region within that country. On 15 March 1939 it declared its independence as the "Republic of Carpatho-Ukraine"; however, on that same day it was occupied and annexed by Hungary. 
+Beginning in October 1944, the territory was occupied by the Soviet Red Army and was briefly organized as Transcarpathian Ukraine (1944—1946), until in 1946 it was incorporated into the Ukrainian Soviet Socialist Republic.
+Between 1939 and 1944, 80,000 Carpathian Ukrainians perished.

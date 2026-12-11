@@ -1,0 +1,2 @@
+Hungarian State > Military situation > Hungarian offensive
+After the battle of Kápolna, Görgey was immediately appointed commander-in-chief, replacing Dembinski. Ably supported by György Klapka and János Damjanich, he successfully pushed back the Austrian forces. The battles of Szolnok (on 5 March), Isaszeg (on 6 April), Vác (on 10 April), and Nagysarló (on 19 April) were important successes for the Hungarians. On 21 May 1849, Buda, the Hungarian capital, was recaptured by the Hungarian forces.

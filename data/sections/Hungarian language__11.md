@@ -1,0 +1,3 @@
+Hungarian language > Grammar > Adjectives
+Adjectives precede nouns (a piros alma 'the red apple') and have three degrees: positive (piros 'red'), comparative (pirosabb 'redder') and superlative (a legpirosabb 'the reddest').
+If the noun takes the plural or a case, an attributive adjective is invariable: a piros almák 'the red apples'. However, a predicative adjective agrees with the noun:  az almák pirosak 'the apples are red'. Adjectives by themselves can behave as nouns (and so can take case suffixes): Melyik almát kéred? – A pirosat. 'Which apple would you like? – The red one'.

@@ -1,0 +1,3 @@
+Interwar Hungary > First Hungarian Republic
+On October 31, 1918, the Hungarian Democratic Republic was created by revolution that started in Budapest after the dissolution and break-up of Austria-Hungary at the end of World War I.  The official proclamation of the republic was on November 16, 1918, and Mihály Károlyi was named as the republic's prime minister. This event also marked the independence of Hungary which had been ruled by the Habsburg monarchy for several centuries.
+The First Hungarian Republic did not last long. Another revolution in 1919 marked the end of this state and the creation of a new communist state known as Hungarian Soviet Republic.

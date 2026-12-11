@@ -1,0 +1,3 @@
+Hungarian Revolution of 1848 > War of Independence > Spring Campaign > Situation
+By late March 1849, the I, II, III, and VII Hungarian corps—around 50,000 men and 200 cannons—crossed the Tisza and prepared to strike the Austrians from multiple directions. Görgei aimed to surround and defeat the enemy near Gödöllő. Overall, Hungary had 101,000 soldiers and 624 guns.
+Windisch-Grätz, unaware of Hungarian movements, abandoned the Debrecen offensive and concentrated forces around Pest—55,000 troops and 220 cannons. Additional Austrian and allied forces (for example, the Russian troops in Transylvania) were stationed in Transylvania and southern Hungary, totaling 115,000 troops, without counting the tens of thousands of Romanian militias.

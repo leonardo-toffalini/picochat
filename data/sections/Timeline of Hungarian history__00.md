@@ -1,0 +1,2 @@
+Timeline of Hungarian history
+The timeline of Hungarian history lists the important historical events that took place in the territory of the Carpathian Basin, in the territory of the historical Hungarian lands, i.e belonging to the former Kingdom of Hungary, history of Hungarians and events closely connected to the history of Hungary.

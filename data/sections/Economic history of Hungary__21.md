@@ -1,0 +1,3 @@
+Economy of Hungary > Currency
+The currency of Hungary is the Hungarian forint (HUF, Ft) since 1 August 1946. A forint consists of 100 fillérs; however, since these have not been in circulation since 1999, they are only used in accounting.
+There are six coins (5, 10, 20, 50, 100, 200) and six banknotes (500, 1000, 2000, 5000, 10,000 and 20,000). The 1 and 2 Forint coins were withdrawn in 2008, yet prices remained the same as stores follow the official rounding scheme for the final price. The 200 Forint note was withdrawn on 16 November 2009.

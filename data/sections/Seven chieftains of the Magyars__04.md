@@ -1,0 +1,3 @@
+Seven chieftains of the Magyars > Statues
+In Budapest, Hungary, the Heroes' Square, better known as Hősök tere, has a representation of the different chieftains at the base of the column.
+At the base of the column is a group of seven mounted figures representing the Magyar chieftains who led the Hungarian people into the Carpathian basin. In the front is Árpád, considered the founder of the Hungarian nation. Behind him are the chieftains Előd, Ond, Kond, Tas, Huba, and Töhötöm (Tétény). Little survives in the historical record about these individuals and both their costumes and their horses are considered to be more fanciful than historically accurate.

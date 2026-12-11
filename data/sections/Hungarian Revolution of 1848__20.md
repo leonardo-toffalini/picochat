@@ -1,0 +1,7 @@
+Hungarian Revolution of 1848 > Military organization > Birth of the Hungarian Army after the Revolution
+Article III of 1848 granted Hungary military authority, though the emperor resisted. After May 7, Hungarian orders became binding, and by June, rights extended to the Military Frontier—due more to the Empire’s internal crises than goodwill.
+The National Guard, created under Article XXII, aimed to preserve order but evolved into a defensive force. Initially limited to wealthier citizens, it grew to 55,000–60,000 by mid-April, though poorly armed and trained.
+With unrest growing—especially from Serb rebels in the south—Hungary needed a reliable force. On April 15, a regular National Guard of 10,000 was formed, organized by Colonel Manó Baldacci. By August, the goal was met, and battalions deployed to the southern front. However, they proved inadequate for long-term field operations.
+As compulsory mobilization failed, Hungary began forming mobile volunteer units. These were trained in camps (Vác, Pápa, Szolnok, Arad) and joined by some irregular forces.
+War Minister Lázár Mészáros returned in May to organize the ministry and deploy troops. His efforts to repatriate Hungarian units met resistance from Vienna. Only a few battalions returned, and one was even forced to fight against Hungary. Some hussar regiments returned legally or by desertion.
+Eventually, the War Ministry commanded 28 Landwehr battalions and 9 hussar regiments, but full recruitment reforms stalled as the Emperor refused to ratify the new law.

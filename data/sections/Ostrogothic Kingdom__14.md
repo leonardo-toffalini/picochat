@@ -1,0 +1,6 @@
+Ostrogothic Kingdom > In popular culture
+The 1876 historical novel A Struggle for Rome by Felix Dahn (and its two-part screen adaptation in 1968 and 1969) focuses on the struggle among the Byzantines, the Ostrogoths and the native Italians over control of Italy after Theodoric's death.
+The 1938 historical novel Count Belisarius by Robert Graves describes the campaigns of the Byzantine general Belisarius to conquer the Ostrogothic Kingdom during the reign of Justinian.
+In the 1941 alternate history novel Lest Darkness Fall by L. Sprague de Camp, a modern archaeologist is transported through time to Ostrogothic Italy, helps to stabilise it after Theodoric's death, and averts its conquest by Justinian.
+Guy Gavriel Kay's Sarantine Mosaic series takes place in a setting based on Ostrogothic Italy and the East Roman Empire, just before the Gothic War.
+Gary Jennings' 1993 novel Raptor documents the rise of Theodoric the Great and the Ostrogothic Kingdom through the eyes of a fictional hermaphrodite Thorn.

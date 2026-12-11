@@ -1,0 +1,4 @@
+Hungary in World War II > Oppression at home > Forced labor
+The forced labor service system was introduced in Hungary in 1939. The system affected primarily the Jewish population, but many people belonging to minorities, sectarians, leftists and Roma were also inducted.
+Thirty-five thousand to 40,000 forced laborers, mostly Jews or of Jewish origin, served in the Hungarian Second Army, which fought in the USSR (see below). Eighty percent of them—28,000 to 32,000 people—never returned; they died either on the battlefield or in captivity.
+Approximately half of the 6,000 Jewish forced laborers working in the copper mines in Bor, Yugoslavia (now Serbia) were executed by the Germans during the death march from Bor to Győr in August–October 1944, including the 35-year-old poet Miklós Radnóti, shot at the Hungarian village of Abda for being too weak to continue after a savage beating.

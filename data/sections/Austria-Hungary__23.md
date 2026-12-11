@@ -1,0 +1,10 @@
+Austria-Hungary > Administrative division
+In political terms, Austria-Hungary was divided into two parts: the Austrian lands, officially called the “Kingdoms and Lands Represented in the Imperial Council” (die im Reichsrate vertretenen Königreiche und Länder), governed through the Imperial Council (Reichsrat), and the Kingdom of Hungary, which included the historic lands of the Hungarian Crown and was subordinate to the Hungarian parliament and government.
+Informally, these two parts were referred to as Cisleithania and Transleithania respectively. The annexed Condominium of Bosnia and Herzegovina in 1908 was not included in either Cisleithania or Transleithania and was administered by special governing authorities.
+
+In administrative terms, Austria-Hungary was divided into the following constituent parts (Crown Lands).
+
+The representative bodies of the constituent parts (Hungary and Croatia) were the regional diets (Landtage), while the executive authorities were the regional governments, consisting of a regional prime minister and regional ministers.
+The emperor in the crown lands was represented by the Statthalterei (Statthalterei). The representative bodies of the crown lands were the regional diets (Landtage), while the executive authorities were the regional committees (Landesausschuss), headed by the regional governor (Landeshauptmann) and regional councillors (Landesräte).
+At district level, the imperial administration was represented by district captaincies (Bezirkshauptmannschaften). In cities, the representative bodies were municipal councils (Gemeinderäte), and the executive bodies were city councils (Stadträte), consisting of a mayor (Bürgermeister) and city councillors (Stadträte).
+In municipalities, the representative bodies were municipal assemblies (Gemeindevertretungen), while the executive bodies were municipal committees (Gemeindeausschüsse), consisting of a mayor and municipal councillors.

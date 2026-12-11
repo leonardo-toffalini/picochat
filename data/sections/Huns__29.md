@@ -1,0 +1,2 @@
+Huns > Material culture > Armor
+Defensive equipment and chainmail are rare finds in Hunnic period graves. Ammianus makes no mention of any use of armor among the Huns. However, it is believed that the Huns made use of lamellar armor, a style of armor popular among steppe nomads during this time. Metal armor was probably a rarity. The Huns may have used a type of helmet known as the Spangenhelm, but Hunnic nobles may have worn helmets of various types.

@@ -1,0 +1,3 @@
+Hungarian Reform Era > Antecedents
+In line with other upheavals in 1848, the ideas of nationalism and liberalism had spread to Hungary. The feudal system of Hungary held it back economically compared to its neighbors, and as such officials moved to modernize the Hungarian government and economy.
+In István Széchenyi's book, Credit, the ideas of the abolition of antiquity and the elimination of "robotic systems" were introduced, those which would later be principles of the Diet. He argued that agriculture wouldn't develop and land sales wouldn't grow if feudal restrictions were to remain in place, because landowners would be unable to get credit to their properties.

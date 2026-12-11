@@ -1,0 +1,7 @@
+Hungarian Revolution of 1848 > War of Independence > Autumn Campaign > Operations in the main theater of war
+On September 11, Ban of Croatia Josip Jelačić invaded Hungary with 50,000 troops. Hungarian forces, led by General János Móga, initially retreated north to Székesfehérvár but repelled Jelačić at the Battle of Pákozd on September 29. 
+
+After a brief truce, Jelačić withdrew. Popular uprisings in Transdanubia disrupted Croatian supply lines, and intercepted messages revealed Austrian backing. On October 7, Hungarian troops and militias led by the Colonels Artúr Görgei and Mór Perczel forced a 9000 strong Croatian corps to Surrender at Ozora.
+
+Meanwhile, the Hungarian forces followed Jelačić to the Austrian border. The Vienna Uprising began on October 6, forcing the emperor to flee the city. However, the Hungarian commanders hesitated to intervene and help the rebels against the imperial army, which was led by Field Marshal Alfred I, Prince of Windisch-Grätz. Finally, on October 30, under pressure from Kossuth, they advanced, but were defeated in the Battle of Schwechat the following day.
+After the emperor’s October 3 manifesto, fortresses in Transylvania and Banat, including Arad and Temesvár, defected. Hungary retained Komárom and others west of the Tisza River, while the east mostly remained imperial.

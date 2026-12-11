@@ -1,0 +1,6 @@
+Kingdom of Hungary > History > Early modern history > Hungarian Revolution of 1848
+The European revolutions of 1848 swept into Hungary, as well. The Hungarian Revolution of 1848 sought to redress the long suppressed desire for political change, namely independence. The Hungarian National Guard was created by young Hungarian patriots in 1848. In literature, this was best expressed by the greatest poet of the revolution, Sándor Petőfi.
+As war broke out with Austria, Hungarian military successes, which included the campaigns of the Hungarian general, Artúr Görgey, forced the Austrians on the defensive. One of the most famous battles of the revolution, the Battle of Pákozd, was fought on 29 September 1848, when the Hungarian revolutionary army led by Lieutenant-General János Móga defeated the troops of the Croatian Ban Josip Jelačić. Fearing defeat, the Austrians pleaded for Russian help. The combined forces of the two empires quelled the revolution. The desired political changes of 1848 were again suppressed until the Austro-Hungarian Compromise of 1867.
+Population 1910 (Kingdom of Hungary without Kingdom of Croatia-Slavonia)
+
+Population 1910 (Lands of the Crown of Saint Stephen)

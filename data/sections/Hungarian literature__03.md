@@ -1,0 +1,3 @@
+Hungarian literature > Enlightenment and the language reform
+The first Enlightenment writers in Hungary were Maria Theresia's bodyguards (György Bessenyei, János Batsányi and so on). The greatest poets of the time were Mihály Csokonai Vitéz and Dániel Berzsenyi.
+The most prominent figure of Hungarian language reform was Ferenc Kazinczy, who helped make the Hungarian language a useful tool for scientific theorization; many new words were coined for describing new inventions, for example, mozdony (locomotive). Previously, the loanword lokomotív had been used.

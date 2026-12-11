@@ -1,0 +1,2 @@
+Hungarian literature
+Hungarian literature is the body of written works primarily produced in Hungarian, and may also include works written in other languages (mostly Latin), either produced by Hungarians or having topics which are closely related to Hungarian culture. While it was less known in the English-speaking world for centuries, Hungary's literature gained renown in the 19th and 20th centuries, thanks to a new wave of internationally accessible writers like Mór Jókai, Antal Szerb, Sándor Márai, Imre Kertész and Magda Szabó.

@@ -1,0 +1,2 @@
+Hungarians > History > Pre-4th century AD
+During the 4th-3rd millennium BC, the Uralic-speaking peoples in Siberia began to split up. Some dispersed towards the west and came into contact with Turkic- and Iranic-speaking peoples who were spreading northwards. From at least 2000 BC onwards, Ugric-speakers became distinguished from the rest of the Uralic-speaking peoples. Judging by evidence from burial mounds and settlement sites, they interacted with the Indo-Iranian Andronovo culture and Baikal-Altai Asian cultures.

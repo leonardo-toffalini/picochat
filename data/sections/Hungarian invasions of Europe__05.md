@@ -1,0 +1,2 @@
+Hungarian invasions of Europe > Tactics
+Their army used mostly highly mobile light cavalry. Attacking without warning, they quickly plundered the countryside and departed before any defensive force could be organized. If forced to fight, they would harass their enemies with arrows and suddenly retreat, which would tempt their opponents to break ranks and pursue, and the Hungarians would then turn to fight them singly. This tactic is formally known as a feigned retreat.

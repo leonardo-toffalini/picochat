@@ -1,0 +1,2 @@
+Hungarian occupation of Yugoslav territories > Aftermath > Formal apologies
+In 2013, the National Assembly of Serbia adopted a declaration condemning the atrocities which were committed against Hungarian civilians between 1944 and 1945. On 26 June 2013, Hungarian President János Áder visited Serbia and formally apologised for war crimes committed against Serbian civilians by Hungarian forces during World War II.

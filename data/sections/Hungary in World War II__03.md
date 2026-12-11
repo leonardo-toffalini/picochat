@@ -1,0 +1,2 @@
+Hungary in World War II > Territorial expansion > First Vienna Award
+On 2 November 1938, the First Vienna Award transferred to Hungary parts of southern Slovakia and Carpathian Ruthenia from Czechoslovakia, an area amounting to 11,927 km2 and a population of 869,299 (86.5% of which were Hungarians). Between 5 and 10 November, Hungarian armed forces occupied the newly transferred territories.

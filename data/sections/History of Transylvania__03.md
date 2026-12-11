@@ -1,0 +1,4 @@
+History of Transylvania > Ancient history > Dacian states
+A kingdom of Dacia existed at least as early as the early second century BCE under King Oroles. Under Burebista, the foremost king of Dacia and a contemporary of Julius Caesar, the kingdom reached its maximum extent. The area now constituting Transylvania was the political center of Dacia.
+The Dacians are often mentioned by Augustus, according to whom they were compelled to recognize Roman supremacy. However, they were not subdued and in later times crossed the frozen Danube during winter and ravaging Roman cities in the recently acquired Roman province of Moesia.
+The Dacians built several important fortified cities, among them Sarmizegetusa (near the present Hunedoara). They were divided into two classes: the aristocracy (tarabostes) and the common people (comati).

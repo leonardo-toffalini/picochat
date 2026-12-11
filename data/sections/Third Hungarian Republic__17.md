@@ -1,0 +1,4 @@
+History of Hungary > Modern history > Interwar period (1918–1939)
+After the collapse of a short-lived communist regime, according to historian István Deák:
+
+Between 1919 and 1944 Hungary was a rightist country. Forged out of a counter-revolutionary heritage, its governments advocated a "nationalist Christian" policy; they extolled heroism, faith, and unity; they despised the French Revolution, and they spurned the liberal and socialist ideologies of the 19th century. The governments saw Hungary as a bulwark against bolshevism and bolshevism's instruments: socialism, cosmopolitanism, and Freemasonry. They perpetrated the rule of a small clique of aristocrats, civil servants, and army officers, and surrounded with adulation the head of the state, the counterrevolutionary Admiral Horthy.

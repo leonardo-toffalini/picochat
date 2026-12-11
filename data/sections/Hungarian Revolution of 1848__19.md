@@ -1,0 +1,5 @@
+Hungarian Revolution of 1848 > Military organization > Imperial-Royal Army in Hungary before the Revolution
+The Austrian Empire was divided into 12 military headquarters, five of which (Buda, Nagyszeben, Zagreb, Pétervárad, and Temesvár) operated in the Lands of the Hungarian Crown. Hungary had a stronger imperial military presence than other regions, with six divisions, each comprising two brigades.
+Pest housed the artillery division HQ, overseeing artillery and wagon logistics for Hungary and Transylvania. In peacetime, the Empire had 58 infantry regiments—13 from Hungary and 2 from Transylvania. The Military Frontier provided 18 border guard regiments, mostly with non-Hungarian soldiers.
+The cavalry had 37 regiments, including 12 hussar ones, all recruited from Hungary and Transylvania. Engineer and artillery units were staffed from outside Hungary. Recruitment followed strict quotas and 10-year service terms.
+By early 1848, only a portion of the Hungarian-recruited troops were stationed in Hungary, with a number of them still deployed abroad. Basic combat units included infantry battalions, cavalry regiments, and artillery batteries.

@@ -1,0 +1,2 @@
+Reformation in the Kingdom of Hungary > Impacts > Triumph of Protestantism
+About 5,000 parishes existed in tripartite Hungary around 1600. Protestants dominated more than 3,700 parishes, implying that more than 75% of the population adhered to a Protestant denomination. The Reformed Church held about 1,150 churches in Transylvania proper and the Partium, 650 churches in Royal Hungary and 250 in Ottoman Hungary. The Catholic Church had lost around 90% of its adherents.

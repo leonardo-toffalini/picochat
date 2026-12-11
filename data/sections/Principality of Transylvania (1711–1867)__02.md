@@ -1,0 +1,2 @@
+Principality of Transylvania (1711–1867) > Borders
+Before its abolition in 1867, the Principality of Transylvania bordered the Habsburg Kingdom of Hungary to the northwest and west, the Habsburg Duchy of Bukovina to the northeast, the Habsburg Military Frontier to the southwest, and the United Principalities of Moldavia and Wallachia to the south and east.

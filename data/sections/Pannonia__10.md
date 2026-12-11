@@ -1,0 +1,2 @@
+Pannonia > Economy
+The country was fairly productive, especially after the great forests had been cleared by Probus and Galerius. Before that time, timber had been one of its most important exports. Its chief agricultural products were oats and barley, from which the inhabitants brewed a kind of beer named sabaea. Vines and olive trees were little cultivated. Pannonia was also famous for its breed of hunting dogs. Although no mention is made of its mineral wealth by the ancients, it is probable that it contained iron and silver mines.

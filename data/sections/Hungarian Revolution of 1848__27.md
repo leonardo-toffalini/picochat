@@ -1,0 +1,4 @@
+Hungarian Revolution of 1848 > War of Independence > Winter Campaign > Main theater of war – Western Front
+On December 14, Austrian forces led by Windisch-Grätz crossed into Hungary. After capturing Pozsony and Győr with little resistance, they defeated Perczel at the Battle of Mór (December 30). The Hungarian government evacuated Pest for Debrecen. By early January, the Hungarian army regrouped along the Tisza.
+Hungarian forces launched a limited counterattack in January, retaking Szolnok and defeating Austrian units in the Battle of Cegléd. However, they lost fortresses like Lipótvár and Eszék.
+Görgei’s corps withdrew through northern Hungary to the east, luring after him important Austrian forces. He delivered a proclamation in Vác urging discipline, which caused political tension with Kossuth. After resting and training recruits, Görgei defeated Austrian forces at the Battle of Branyiszkó (February 5).
